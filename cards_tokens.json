@@ -27958,5 +27958,17 @@
     "text": "<b><b>연계</b>:</b> 효과는 비밀!",
     "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/2b6c8978a8d6a5167e0e588e4a7d00715d6162871526466e5206ccbc2f29ee0c.png",
     "cropImage": "https://art.hearthstonejson.com/v1/tiles/BE_720t12.jpg"
+  },
+  "134968": {
+    "id": 134968,
+    "name": "크툰의 주시",
+    "manaCost": 0,
+    "cardType": "주문",
+    "minionType": null,
+    "attack": null,
+    "health": null,
+    "text": "<b>생명력 흡수</b> 적 하수인에게 5의 피해를 줍니다. <b>생명력 흡수</b> 적 하수인에게 20의 피해를 줍니다.",
+    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/6dfda9fdc52eace108ec3d791209069441976c4e6a179db19ad8afb70054dbb9.png",
+    "cropImage": "https://art.hearthstonejson.com/v1/tiles/BE_013t6.jpg"
   }
 }

@@ -41246,6 +41246,10 @@
     "text": "<b>Taunt</b> <b>Deathrattle:</b> Draw cards equal to this minion's Attack.",
     "flavor": "While others go out and fight Old Gods, some just prefer to stay at base and stock up on food."
   },
+  "134968": {
+    "name": "Glare of C'Thun",
+    "img": "36853a9b2d3048321deb1741201a3f59240c27759c599e46d4779107c9eef276"
+  },
   "_meta": {
     "type": {
       "영웅": "Hero",
@@ -41377,7 +41381,10 @@
       "예고": "Herald",
       "준비": "Prepare",
       "조립": "Assemble",
-      "고대 신": "Old God"
+      "고대 신": "Old God",
+      "튼튼함": "Resilient",
+      "임무": "Mission",
+      "원소의 기원": "Elemental Invocation"
     },
     "rarity": {
       "1": "Common",
