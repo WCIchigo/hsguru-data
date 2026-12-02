@@ -2846,7 +2846,7 @@
   },
   "116025": {
     "img": "564149f8ab1decab64baaa7ca86670834e613b7c7e5c9dab356c473aa40c1958",
-    "text": "<b>Activate ( ):</b> Trigger another friendly minion's end of turn effects."
+    "text": "<b>Activate (0):</b> Trigger another friendly minion's end of turn effects."
   },
   "116026": {
     "name": "Efficient Engineer",
@@ -4239,8 +4239,8 @@
     "text": "<b>Deathrattle:</b> Increase your maximum Gold by 2."
   },
   "126583": {
-    "img": "924f273fb75bdc1d0c482c8d4e6689da3245bf445a8ea0d2eeca3f4b3eb4ff6c",
-    "text": "<b>Activate ( ):</b> Get 5 <b>Blood Gems</b>. They also count as Tavern spells."
+    "img": "9d0304667b632dd5a85102335371cfb7d41ec0f00f1e2f4bfb97c052f6e9aea0",
+    "text": "<b>Activate (0):</b> Get 5 <b>Blood Gems</b>. They also count as Tavern spells."
   },
   "126584": {
     "img": "d1dbd20b85a7f1cb7155aca7b6266baab00392427b47f514dbf5b81fad48d5d5",
@@ -4782,8 +4782,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_581_G_triple.png"
   },
   "127721": {
-    "img": "01a90683f3b06f27708583d6f63c80ef4930f31d00f8fab5adee04d5a149c8b7",
-    "text": "<b>Activate ( ):</b> Consume another friendly minion to gain its stats and 3 Gold."
+    "img": "d2eb4f2b634442bf2017953fabfaa79f80a2423a858f94233c2676dcf0474695",
+    "text": "<b>Activate (0):</b> Consume another friendly minion to gain its stats and 3 Gold."
   },
   "127722": {
     "name": "Timewarped Devourer",
@@ -4966,8 +4966,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_313_G_triple.png"
   },
   "127868": {
-    "img": "e699390df607b62a93397ee5457d24d8940f5d7dc61f73bfa385191b88d6dff1",
-    "text": "<b>Activate ( ):</b> Discard a card for this to play 4 <b>Blood Gems</b> on all your minions."
+    "img": "6640278b282b232ca0d7006e1bec5228402e47cf74dd1875c5f72f1cae1f58df",
+    "text": "<b>Activate (0):</b> Discard a card for this to play 4 <b>Blood Gems</b> on all your minions."
   },
   "127872": {
     "name": "Timewarped Summoner",
@@ -5706,7 +5706,7 @@
   },
   "132215": {
     "img": "2b157aa9f42848e13f1ce4578868b7ebfdabb79b51a6535caedd1c9cca256e01",
-    "text": "<b>Activate ( ):</b> Discard a card to get a random Aberration."
+    "text": "<b>Activate (0):</b> Discard a card to get a random Aberration."
   },
   "132216": {
     "name": "Mindbending Recruiter",
@@ -6803,8 +6803,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_835_G_triple.png"
   },
   "135962": {
-    "img": "af5cb41559797a085e7b73922e92f398747127b2a5511ae04db403680d4bcf78",
-    "text": "<b>Activate ( ):</b> Sell a friendly minion to gain its <b>Bonus Keywords</b> and stats."
+    "img": "823b78e455825999bf9fcae8e4041d106b5ff176fd8ef8a37d0a9f869b8dfe20",
+    "text": "<b>Activate (0):</b> Sell a friendly minion to gain its <b>Bonus Keywords</b> and stats."
   },
   "135963": {
     "name": "Timewarped Avalanche Caller",
@@ -6872,7 +6872,7 @@
   },
   "135981": {
     "img": "a0e7353dfc8a573c568bf8edeb9a01b4e7b3e3eb2f3a0d13944d288f4ab2b109",
-    "text": "<b>Reborn</b> <b>Activate ( ):</b> Discard a card to give your left-most Aberration <b>Reborn</b> until next turn."
+    "text": "<b>Reborn</b> <b>Activate (0):</b> Discard a card to give your left-most Aberration <b>Reborn</b> until next turn."
   },
   "135982": {
     "name": "Faceless Necromancer",
@@ -6907,15 +6907,15 @@
     "text": "Give your Dragons \"At the end of your turn, gain + /+ .\""
   },
   "136016": {
-    "img": "32c67cd43f5caee5de3d1ebb847cb39e5e7da82cc7e5b0bd1c24876b2401c917",
-    "text": "<b>Activate ( ):</b> Destroy another friendly minion to gain \"<b>Deathrattle:</b> Summon that minion\" until next turn."
+    "img": "99822ca8401e902fcbc8aef14ae0934b692cef1b1c5674f91cf9b0366adc6c63",
+    "text": "<b>Activate (0):</b> Destroy another friendly minion to gain \"<b>Deathrattle:</b> Summon that minion\" until next turn."
   },
   "136017": {
     "name": "Timewarped Graverobber",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_825_G_triple.png"
   },
   "136018": {
-    "img": "8b33d875c80418e7fd29d9609c70f889dfbb54adfa836c39273728779fb7de0f",
+    "img": "c73888d0a417b3320a270e1eab34c2532fd97e9fb9495b78f5a711ea8598b542",
     "text": "<b>Activate (0):</b> Get a plain copy of a random friendly minion <i>(except <b><b>Timewarp</b>ed</b> minions)</i>."
   },
   "136019": {
@@ -6979,8 +6979,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_899_G_triple.png"
   },
   "136067": {
-    "img": "be19598c5a2144ff1cf731d822476864acb58ff04ac05907bd3512133fe0f40e",
-    "text": "<b><b>Activate ( ):</b> Discover</b> a 2-Cost card from the Major <b><b>Timewarp</b>.</b>"
+    "img": "3b0b1f6cfe6d8b94af596a49fe2b5c942b89a531f6ec4b891099ba047fb42844",
+    "text": "<b><b>Activate (0):</b> Discover</b> a 2-Cost card from the Major <b><b>Timewarp</b>.</b>"
   },
   "136069": {
     "name": "Timewarped Murozond",
@@ -7074,8 +7074,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_811_G_triple.png"
   },
   "136135": {
-    "img": "3e2ada9a7c51859cfa6d84eb731b770926e379f41505a4137075530de2e83a08",
-    "text": "<b>Battlecry and Activate ( ):</b> This plays 2 <b>Blood Gems</b> on all your other minions."
+    "img": "d9d8acc90d72a3c2f8a384e20a695473b7389ca2c25e2b148926b7065cb45a98",
+    "text": "<b>Battlecry and Activate (0):</b> This plays 2 <b>Blood Gems</b> on all your other minions."
   },
   "136136": {
     "name": "Timewarped Gem Smuggler",
@@ -7209,7 +7209,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_314_G_triple.png"
   },
   "136264": {
-    "img": "0a3e066a09b6f32d4e0e964744b893f2f91fc7262c1373b9de0d5761ea427d4c",
+    "img": "baca9cdcfb6dfe6c15ee37c6bdab1235821bef513366f53e0e019b2bbaaa6c5a",
     "text": "<b>Reborn</b> <b>Activate (0):</b> Discard a card to give your left-most Aberration <b>Reborn</b>."
   },
   "136265": {
@@ -7421,8 +7421,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_400_G_triple.png"
   },
   "136407": {
-    "img": "f55dc5624bde2363f4063e0c4b95e1f048043f0f8c9cc8cde37f9b1dde1e2d1a",
-    "text": "<b>Activate ( ):</b> Trigger all friendly end of turn effects."
+    "img": "e331344aa65b22fd6aaf0e70f143df10b78744e56a6655a53a60b4132a6eafd7",
+    "text": "<b>Activate (0):</b> Trigger all friendly end of turn effects."
   },
   "136408": {
     "name": "Timewarped Engineer",
@@ -7461,7 +7461,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_503_G_triple.png"
   },
   "136443": {
-    "img": "d1dffab352e1246d0df84020f305464b5a69eea1b7c3cae4b16920f271b84cc3",
+    "img": "9e18b5a1f3b9ad7c8d43b0ad545c77308b53ae94813c4cf417c0d3495605951a",
     "text": "<b>Activate (0):</b> Choose a minion in the Tavern. Consume it to gain its <b><b>Bonus Keyword</b>s</b> and stats."
   },
   "136444": {
@@ -7469,7 +7469,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_305_G_triple.png"
   },
   "136445": {
-    "img": "63daae712e3eae8e24da29128d0becf865353f56f7ba67b3ff1f9a3967ca4dbd",
+    "img": "210ba14d1434a886d2e347fc04b88398d48128e44d9103fce7a713e1012deb37",
     "text": "<b>Activate (0):</b> Cast Echoing Roar on this and another friendly minion."
   },
   "136446": {
