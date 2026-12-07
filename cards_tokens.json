@@ -23444,7 +23444,7 @@
     "attack": 2,
     "health": 1,
     "text": "<b>죽음의 메아리</b>: 모든 적에게 2의 피해를 무작위로 나누어 입힙니다.",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/0a924f53b8b56f5771581aa0bf3d8a8c122475613f1b2b2709a86b1cecfb8740.png",
+    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/fc36d34cc3cecf5a0752666f8874cfcb3d3c87f5ea8450ec816a5eecfa6c614b.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/bdb743e49e90d33ff90d119ec6c40e0bc53511e588d6799a9568327c6252092a.png"
   },
   "118227": {
@@ -27968,7 +27968,7 @@
     "attack": null,
     "health": null,
     "text": "<b>생명력 흡수</b> 적 하수인에게 5의 피해를 줍니다. <b>생명력 흡수</b> 적 하수인에게 20의 피해를 줍니다.",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/6dfda9fdc52eace108ec3d791209069441976c4e6a179db19ad8afb70054dbb9.png",
+    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/169092cf3962f1c83bda84ade554fc6ee49278a16836abcd2e4cd4868b05b8e8.png",
     "cropImage": "https://art.hearthstonejson.com/v1/tiles/BE_013t6.jpg"
   }
 }

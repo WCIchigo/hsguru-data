@@ -34921,7 +34921,7 @@
     "img": "df3f085bddac6cfe0852c34996db4e2ef55070336481f09ba79960dc4b7593ab"
   },
   "117531": {
-    "img": "11b2f69a83ce0523b9d9ad21e395e23e91249333b0b5b63119d28a0d8721b02c",
+    "img": "41dc94d14a3206a92e5dc1c2340f89e23bb7ab831bba7dd42d53e533c42e00bd",
     "text": "After you summon an Elemental, deal 3 damage to a random enemy.",
     "flavor": "This story will blow you away."
   },
@@ -34956,7 +34956,7 @@
     "flavor": "Day 10. A Tortollan named Bralma took Niri, Elise, and I deep into the mountain. She showed us how the Tortollans move lava up from the base of the volcano through a system of “lavaqueducts.” I was shocked to find a pack of Volcanosaurs living there!"
   },
   "117544": {
-    "img": "93031e36db97199ba59032af4eb79daa472f6960513fc73aeae63d1f125db858",
+    "img": "fc156a2bce37b290e4923894e63158a871edd64efa099e885a12d9a5024d7812",
     "text": "<b>Quest:</b> Cast 6 Holy spells. <b>Reward:</b> Life's Breath. <b>Quest:</b> Cast 6 Shadow spells. <b>Reward:</b> Death's Touch.",
     "flavor": "Day 6. Today we found ourselves in a glade tormented by conflicting Holy and Shadow magic. At its center were two enormous Elementals, like opposite sides of the same coin. I hope one day we'll return here to see this broken place restored to peace."
   },
@@ -35553,7 +35553,7 @@
     "flavor": "Summons storms. Breathes fire. But first, does a sick loop-de-loop."
   },
   "118222": {
-    "img": "ba9e426b4e380d06d4bfc2c49a204a3514bbb5529c12c2daa33a6719050ef4d0",
+    "img": "0160d4c8412d815e838267b176b0dd19270aa9fa72887f330981df197d11d470",
     "text": "<b>Deathrattle:</b> Deal 2 damage randomly split among all enemies.",
     "flavor": "\"Hey, I'm sizzlin' here!\""
   },
@@ -38431,7 +38431,7 @@
     "flavor": "But Leviathans are traditionally so unthreatening!"
   },
   "123546": {
-    "img": "194333e4df2e800e8fac3f12c7834ac2de52d292fea0003cd5fe551661275cf3",
+    "img": "6a38574e6001ba5252d97581cdb16b37bbb9a62c4edaa7ec89e4abe5724ee910",
     "text": "<b>Herald</b> Onyxia. Deal 4 damage to all enemy minions.",
     "flavor": "What if we tried 23 frames per second to make it look <i>really</i> weird?"
   },
@@ -39908,7 +39908,7 @@
   "128132": {
     "img": "e9bf448df59c03512aff90bdae0b047f971d93918b0cdc3f6e1e53af6a54e046",
     "text": "<b>Battlecry:</b> Reduce the Cost of a card in your hand by (5). This continues to the left and right with (1) less reduction.",
-    "flavor": "M.O.T.H.E.R HAS ARRIVED!"
+    "flavor": "M.O.T.H.E.R. HAS ARRIVED!"
   },
   "128215": {
     "img": "3c78e36574e7ce475c6c16ce3fdfbca25a5b25d48366f1b68cc21f75abd3fe7b",
@@ -39931,8 +39931,8 @@
     "flavor": "The key to his mastery is a solid stack of backup copies."
   },
   "128389": {
-    "img": "cb683f71cb4e1562c7db705a1f4fe6c657e62388e4d7726ae372ffbcd720b4a6",
-    "text": "<b>Old God</b> Cost (1) less for each <b>Deathrattle</b> minion you've summoned this game.",
+    "img": "54eb49b0c0a0034d203016d69f4cc2d59c8e036b81f4b3c394bcda3e02e60b28",
+    "text": "<b>Old God</b> Costs (1) less for each <b>Deathrattle</b> minion you've summoned this game.",
     "flavor": "(2*\"Tcetihcra Dlareme ,Ayerf\")/2 + (\"Ecnecserolffe\" - \"Aetherial Kindling\")"
   },
   "128398": {
@@ -40065,8 +40065,8 @@
     "img": "ad512396bec35adcf9eeefed1b029b61b06e57c3fa3c3e46c8e675a62a606d49"
   },
   "129245": {
-    "img": "ebaa76c3bfaefc228de2bb373679025f9030766e2bcf3e4b64065c14e6257f57",
-    "text": "<b>Battlecry:</b> <b>Discover</b> a spell. Transform it into a 3/3 weapon of the same cost that casts it each attack.",
+    "img": "ca1d549f67e894fb0059f1b2853f4911bcdf0436992555f62521e04b08556425",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a spell. Transform it into a 3/3 weapon of the same Cost that casts it each attack.",
     "flavor": "Archaedas is Azeroth's first Enchanter-Blacksmith, thanks to the Titans farming materials for the Guild Bank, then going on vacation for a few expansions."
   },
   "129250": {
@@ -40471,7 +40471,7 @@
     "flavor": "Likes to burrow in datamines."
   },
   "130113": {
-    "img": "1085a6b1d58db458bffdc666d7561a2f51f1510cb2fd597455b3b403e167076e",
+    "img": "55d9e960220314dfc99fbc6e1baf234ff79e60c51f78ff1aed375172e6681cd5",
     "text": "After you play a <b>Combo</b> card, deal 3 damage to a random enemy.",
     "flavor": "Don't stare at people it's rude!"
   },
@@ -40481,7 +40481,7 @@
     "flavor": "Absolutely snatched."
   },
   "130115": {
-    "img": "c944cd1ad0a0ac54c96cd3cf41b1147f5d3ad9f18d4ad9a8be9fd5f95a9117b9",
+    "img": "ed0c3f5a891705d4fd7577f3d5892797c2bee956b4148b894415b3720c6ce8ad",
     "text": "Costs (2) less for each <b>Combo</b> card played this turn. <b>Battlecry:</b> Draw 2 cards.",
     "flavor": "The \"it's more scared of you than you are of it rule\" does NOT apply here."
   },
@@ -40551,8 +40551,8 @@
     "flavor": "The Earthern go marching 1000 by 1000. Hurrah! Hurrah!"
   },
   "130327": {
-    "img": "68ab5d767e10e286b55a9128944a8edd155c260aa2d7a7608f762b1dfc4a6a82",
-    "text": "<b>Taunt</b>. <b>Battlecry:</b> For each Holy spell in your deck, shuffle in a copy with <b>Cast when Drawn</b>.",
+    "img": "45fc16821df1fb843bfd1ed0ea4ff6159f90e6b18c2fa13d080c2ff525f515e8",
+    "text": "<b>Taunt</b>. <b>Battlecry:</b> For each Holy spell in your deck, shuffle in a copy with <b>Casts When Drawn</b>.",
     "flavor": "Ammoirt-ulto-twya-o-etehret-ok-ereapee-ro-acoh-afrogeerdo-awuigtuhs-ablatl-annucoitn-go-atih-eb-latmobai-tiiyornasd-eodfs-at-hsed-moit-haesrt-at-ictyauns-ofgorrggeedda."
   },
   "130341": {
@@ -40576,12 +40576,12 @@
     "flavor": "The very first words in recorded history. \"Hello Sweetie\""
   },
   "130402": {
-    "img": "fbd710571cc7f539c88e9e708a90471d39d270929e6fb19e1f1522dd86e3673e",
-    "text": "At the end of your turn, if you have cast a Shadow spell, the enemy takes fatigue. Otherwise you do.",
+    "img": "c9a7e011b25d8f39b46203fb19661b00f74731c603f06228f01a5722ea4f4ba1",
+    "text": "At the end of your turn, if you have cast a Shadow spell, the enemy takes Fatigue. Otherwise you do.",
     "flavor": "Throughout the ages, Xal'atath found its way into the hands of legendary wielders. Their deeds would not be as historical if not for the influence of the cursed blade."
   },
   "130403": {
-    "img": "2d100244eab9e94ce749b5191c530f34e163024a06ff7df010bb609fedece52e",
+    "img": "1f5b124d71b9ff80fb76dde22f7c2e7b6bed0b0033dcde4375e12ca7253c3d4e",
     "text": "Summon two 3/4 Voidwings with <b>Lifesteal</b>. <i>(The next Shadow spell you play repeats this!)</i>",
     "flavor": "I do not like void eggs and ham."
   },
@@ -40740,7 +40740,7 @@
   "130765": {
     "img": "efcbeafb1beea4b308bd7f9106558de96989a5c8b6ef7d800ba6ae14fe1ecedd",
     "text": "<b>Battlecry:</b> All your minions deal damage equal to their Attack to a random enemy.",
-    "flavor": "to survive. As Kronn tended to his wounds, Y'Shaarj plotted its revenge. Therezane and Neptulon"
+    "flavor": "to survive. As Kronn tended to his wounds, Y'Shaarj plotted its revenge. Therazane and Neptulon"
   },
   "130769": {
     "img": "da1c57d114c70bfbcc335b1adb9ef25eda3a1c0ea06d85727df8c595a58789d8",
@@ -40855,8 +40855,8 @@
     "flavor": "Based on my video game experience, we're going to have to unlock these doors, defeat the guys inside, then get awesome loot that unlocks a secret ending."
   },
   "131127": {
-    "img": "ebeb9ca8f85d4a1f2d6778d2982e227c945d5d9356dc43698ff796dc2eec3558",
-    "text": "While in your hand, this transforms after you play a card with a rune.",
+    "img": "b547440b6572e9285ef70e7eabe26400d649f6fe0042538aa75a906bd377a7da",
+    "text": "While in your hand, this transforms after you play a card with a Rune.",
     "flavor": "The ultimate Legend Gatekeeper."
   },
   "131157": {
@@ -40930,7 +40930,7 @@
   "131294": {
     "img": "1fb70454dff0fe17b31f59bfc5ceba2768dca5e2ba3a792ea274c1694eec23e0",
     "text": "<b>Battlecry:</b> <b>Assemble</b> a minion with an end of your turn effect.",
-    "flavor": "We need more sand for this build. What are the cords to the desert again?"
+    "flavor": "We need more sand for this build. What are the coords to the desert again?"
   },
   "131302": {
     "name": "Tremoring Elemental",
@@ -40958,7 +40958,7 @@
   "131418": {
     "img": "d4e6afc5442e4b73adc08f3d9e78fb25b1cd373934d49b946aff5acc0b6d3cea",
     "text": "At the start of EVERY player's turn, attack a random enemy.",
-    "flavor": "Wanna know why you're internet went out again? It's because this ran off with the Cat Cable!"
+    "flavor": "Wanna know why your internet went out again? It's because this ran off with the Cat Cable!"
   },
   "131432": {
     "img": "2c97d04ed06152cf92f0d8f61afaef04b9bc2808d1d66ce950b20fce1970c599",
@@ -41025,7 +41025,7 @@
     "img": "4fb71565e9b14be1c77ee935ad7c68a8236b6afe9fc0c7995feff99415f94d0b"
   },
   "132339": {
-    "img": "534fd98e2625f841635a22921f4332dad4d353ffe80e29e1150a93ba4febbee8",
+    "img": "7e4699598f322f40598e64c047ebc0ca7abdac16343f96d98e20b75e738dc420",
     "text": "<b>Old God.</b> If you've triggered all 4 C'Thun abilities this game, this minion's abilities are quadrupled.",
     "flavor": "\"Amitut, Keeper of Amitus\"/2 + (2*\"Incubate\")/2 + (2*\"The Unknowable One\"/3)"
   },
@@ -41074,8 +41074,8 @@
     "img": "37c910443d2b81111f443064eccc3525118986808fcd24ca4378d4eaddfe690a"
   },
   "132535": {
-    "img": "73d5314a57c0da4b369c1f96b1e3a3891eaede7e77ef700ea56a365e15afeedd",
-    "text": "After you play a neutral card, your next spell costs (1) less this turn.",
+    "img": "962421950367f25ad2a2c5ec34a6c48e5eaa8cbf060673df0c4498736f6d4bbb",
+    "text": "After you play a Neutral card, your next spell costs (1) less this turn.",
     "flavor": "Just once, I'd like to meet a peacemaster."
   },
   "132547": {
@@ -41138,7 +41138,7 @@
     "flavor": "\"Hey guys check this out, they just lost their fifth game in a row!\""
   },
   "132673": {
-    "img": "b97299fceb0aa9ac14edf267dd2fca28d3d339e00b5ee46a5cf9bd6d1d83be01",
+    "img": "2f78fa2b881330665f6d10fbaf33e83323864600621d1a97bce4d7d617697b5a",
     "text": "Deal 5 damage to a minion. This continues to the left and right with 1 less damage.",
     "flavor": "Hmm, you know what it's missing? Another Obelisk right in that corner over there."
   },
@@ -41253,7 +41253,7 @@
   },
   "134968": {
     "name": "Glare of C'Thun",
-    "img": "36853a9b2d3048321deb1741201a3f59240c27759c599e46d4779107c9eef276"
+    "img": "5207715bfbad4b51c745cf10fbd75a4218bada074277ba47454693cdf1fb3ac5"
   },
   "_meta": {
     "type": {
