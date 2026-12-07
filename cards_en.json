@@ -40179,6 +40179,11 @@
     "text": "<b>Taunt</b>. <b>Battlecry:</b> Summon a / Beast with <b>Rush</b>. <i>(It has the opposite stats of this minion!)</i>",
     "flavor": "His name is Grimothy."
   },
+  "129818": {
+    "img": "844df7054b7967cc2da45f636472ea9928dc6ea95324654e55c9975184054283",
+    "text": "<b>Battlecry:</b> Draw two cards. After you play one, discard the other.",
+    "flavor": "Follow it, surely nothing will go wrong."
+  },
   "129820": {
     "img": "981ac2c495768ae6d3bd1e092c4fa8b2114e26691584cd208192d86a2948f797",
     "text": "After your hero attacks, get an 'Overdrive'.",

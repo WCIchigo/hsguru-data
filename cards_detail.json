@@ -203098,6 +203098,23 @@
     "rarityName": "특급",
     "dustCost": 400
   },
+  "129818": {
+    "type": "악마",
+    "type2": null,
+    "text": "<b>전투의 함성</b>: 카드를 2장 뽑습니다. 내가 한 장을 낸 후, 나머지 한 장을 버립니다.",
+    "flavorText": "그대로만 하면 절대 잘못되지 않습니다.",
+    "keywords": "전투의 함성",
+    "spellSchool": null,
+    "attack": 2,
+    "health": 2,
+    "durability": null,
+    "armor": null,
+    "collectible": true,
+    "artist": "Max Grecke",
+    "cardSet": "이벤트",
+    "rarityName": "특급",
+    "dustCost": 400
+  },
   "129820": {
     "type": null,
     "type2": null,
