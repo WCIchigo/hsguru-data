@@ -21,3 +21,6 @@
 !cards_bg_entext.json
 !cards_en.json
 !cards_bg_en.json
+
+!temp_img/
+!temp_img/**
