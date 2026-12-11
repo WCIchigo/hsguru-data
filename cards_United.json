@@ -49327,6 +49327,10 @@
     "name": "복시",
     "img": null
   },
+  "132533": {
+    "name": "제국의 잔재",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/ko/132533.png"
+  },
   "132534": {
     "name": "소금쟁이",
     "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/c4f79dc6b22beafeb218bf433f3deaec9f1ce6803d42d388521ffdcb80a08949.png"
@@ -49334,6 +49338,10 @@
   "132535": {
     "name": "모구 전투대장",
     "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/3c794eab44ad74c8b8f1cca2e90da803472f188a0ebf52850d86533ca879cf9a.png"
+  },
+  "132536": {
+    "name": "고대 신의 속삭임",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/ko/132536.png"
   },
   "132547": {
     "name": "흑막 요그사론",
@@ -49470,6 +49478,18 @@
   "132650": {
     "name": "현상금 받기",
     "img": null
+  },
+  "132663": {
+    "name": "비전 문장",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/ko/132663.png"
+  },
+  "132665": {
+    "name": "몰락한 호루사스",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/ko/132665.png"
+  },
+  "132666": {
+    "name": "최초의 타락한 자",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/ko/132666.png"
   },
   "132669": {
     "name": "고대 신의 도래",

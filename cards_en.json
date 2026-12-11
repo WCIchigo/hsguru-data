@@ -41069,6 +41069,11 @@
     "name": "Sun's Radiance",
     "img": "aecb5cf48be455857621620448cdc06e76344e817b3c9e50862f57085f440a83"
   },
+  "132533": {
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/en/132533.png",
+    "text": "<b>Battlecry:</b> Spend 3 Armor to choose a C'Thun ability to trigger.",
+    "flavor": "Honestly, not too bad of a sacrifice to make for the power of an Old God."
+  },
   "132534": {
     "name": "Waterstrider",
     "img": "37c910443d2b81111f443064eccc3525118986808fcd24ca4378d4eaddfe690a"
@@ -41077,6 +41082,11 @@
     "img": "962421950367f25ad2a2c5ec34a6c48e5eaa8cbf060673df0c4498736f6d4bbb",
     "text": "After you play a Neutral card, your next spell costs (1) less this turn.",
     "flavor": "Just once, I'd like to meet a peacemaster."
+  },
+  "132536": {
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/en/132536.png",
+    "text": "Your <b>Old Gods</b> cost (2) less this game. Draw 2 cards.",
+    "flavor": "Say that again…"
   },
   "132547": {
     "img": "95cb157a7a092224fecaf9ef1ba2b2a4384a802e2aed41cb8dd6c47a521b3407",
@@ -41126,6 +41136,21 @@
   "132574": {
     "name": "Fetid Devourer",
     "img": "0753fe06485bdb85305054aaf3bdc8a3bc3adbda1fac093dc10cb7e470784dac"
+  },
+  "132663": {
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/en/132663.png",
+    "text": "Gain an empty Mana Crystal. If C'Thun started in your deck, choose one of its abilities to trigger.",
+    "flavor": "To show you the power of Arcane Seal. I SAWED THIS TOMB IN HALF!"
+  },
+  "132665": {
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/en/132665.png",
+    "text": "<b>Battlecry</b>: If you've played an <b>Old God</b> this game, spin the Wheel of Yogg-Saron.",
+    "flavor": "Eventully sold the wheel to an eccentric gnome looking to start up some kind of fan club over on Darkmoon Isle."
+  },
+  "132666": {
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/en/132666.png",
+    "text": "<b>Battlecry</b>: If you've played a higher Cost card while holding this, <b>Discover</b> any <b>Corrupted</b> card from the past.",
+    "flavor": "I didn’t see the light until I was already <b>Corrupted</b>. And by then, it was nothing to me but blinding."
   },
   "132669": {
     "img": "d1283217dfd36a82f03bc51812043d7e0d6f0498224641a58bab249f874dcdc4",
