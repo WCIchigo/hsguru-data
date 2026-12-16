@@ -24,3 +24,6 @@
 
 !temp_img/
 !temp_img/**
+
+!override_img/
+!override_img/**
