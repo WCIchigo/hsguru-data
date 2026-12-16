@@ -36899,7 +36899,7 @@
     "flavor": "and decrown are mine!"
   },
   "120805": {
-    "img": "https://art.hearthstonejson.com/v1/render/latest/enUS/512x/TIME_713.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/en/120805.png",
     "text": "<b>Battlecry:</b> Summon a 0/8 Chest for your opponent. <i>It's FULL of Coins!</i>",
     "flavor": "A pirate dragon's favorite workout? Treasure chest day."
   },
@@ -40792,7 +40792,7 @@
     "img": "648a909c3acb5b3c12753b44fa98bb535e0b5cc53d4a6ab5a7f3cd37441c5038"
   },
   "130871": {
-    "img": "https://art.hearthstonejson.com/v1/render/latest/enUS/512x/BE_349.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/en/130871.png",
     "text": "After your hero attacks, summon two 2/1 Elementals with <b>Rush</b>.",
     "flavor": "The latest in a long line of revolutionary Old God technology, alongside the eyePod."
   },
@@ -41089,7 +41089,7 @@
     "flavor": "Say that again…"
   },
   "132547": {
-    "img": "https://art.hearthstonejson.com/v1/render/latest/enUS/512x/BE_009.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/en/132547.png",
     "text": "<b>Old God.</b> <b>Battlecry:</b> End your turn. Yogg-Saron takes an extra turn for you. <i>(Once per game)</i>",
     "flavor": "\"Reknit\" + \"Norimim\""
   },

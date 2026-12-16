@@ -11588,7 +11588,7 @@
     "collectible": true,
     "childIds": null,
     "cardId": "YOP_020",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/YOP_020.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/61958.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/ce721cfc7e0b5536ac55dc9290cdca25888e631ed185bc42d0ba99f1a2a9c66d.png",
     "isStandard": false
   },
@@ -21489,7 +21489,7 @@
       107069
     ],
     "cardId": "VAC_916",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/VAC_916.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/106433.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/1c62ea18a4d70a0cc3975cbb64709611cd3eee258a481502106879d3c3e1b219.png",
     "isStandard": false
   },
@@ -30411,7 +30411,7 @@
     "collectible": true,
     "childIds": null,
     "cardId": "EX1_557",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/EX1_557.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/1147.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/2060cae6f9e53122076891d7ad8d6868bce641d1c9ef11df9c93933d97ad7f0f.png",
     "isStandard": false
   },
@@ -90972,7 +90972,7 @@
     "collectible": true,
     "childIds": null,
     "cardId": "DRG_229",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/DRG_229.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/55056.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/bf1d533755266182bdc90818ba8fa45f45743696e02b56bb7ee49b194f99e988.png",
     "isStandard": false
   },
@@ -102209,7 +102209,7 @@
       131302
     ],
     "cardId": "BE_349",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/BE_349.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/130871.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/ac94c7dcab3f17fc7aaa131762a1bc5ba9c4325470f4280661b859aafc1a94a3.png",
     "isStandard": true
   },
@@ -129085,7 +129085,7 @@
     "collectible": true,
     "childIds": null,
     "cardId": "DMF_068",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/DMF_068.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/61625.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/dfc89452bab3fe7252ebf1abb29715b643fed9e92e637b0e73ccc309e1d4b289.png",
     "isStandard": false
   },
@@ -153127,7 +153127,7 @@
       1746
     ],
     "cardId": "TIME_713",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/TIME_713.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/120805.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/9d8aade331febec772d86bc7d8cd48b3220b52eacc169d99fdf9db64d45539bf.png",
     "isStandard": true
   },
@@ -182150,7 +182150,7 @@
       132551
     ],
     "cardId": "BE_009",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/BE_009.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/132547.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/726158ebc11b72abc356272d93b8f82bebfefa3e8e88cf718c2ffe42a5035306.png",
     "isStandard": true
   },

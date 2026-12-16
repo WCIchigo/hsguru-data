@@ -1561,7 +1561,7 @@
   },
   "1147": {
     "name": "내트 페이글",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/EX1_557.png"
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/1147.png"
   },
   "1155": {
     "name": "흉포한 늑대인간",
@@ -11833,7 +11833,7 @@
   },
   "55056": {
     "name": "청동 탐험가",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/DRG_229.png"
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/55056.png"
   },
   "55067": {
     "name": "빛벼림 성전사",
@@ -15557,7 +15557,7 @@
   },
   "61625": {
     "name": "낙천적인 오우거",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/DMF_068.png"
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/61625.png"
   },
   "61626": {
     "name": "집게 기계",
@@ -15889,7 +15889,7 @@
   },
   "61958": {
     "name": "빙하의 경주 선수",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/YOP_020.png"
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/61958.png"
   },
   "61959": {
     "name": "사로잡힌 불사조",
@@ -32941,7 +32941,7 @@
   },
   "106433": {
     "name": "천상의 양조주",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/VAC_916.png"
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/106433.png"
   },
   "106435": {
     "name": "석쇠 관리인",
@@ -41645,7 +41645,7 @@
   },
   "120805": {
     "name": "시간제독 후크테일",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/TIME_713.png"
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/120805.png"
   },
   "120806": {
     "name": "영원의 상자",
@@ -48405,7 +48405,7 @@
   },
   "130871": {
     "name": "눈알망치",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/BE_349.png"
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/130871.png"
   },
   "130873": {
     "name": "투수 초상화",
@@ -49345,7 +49345,7 @@
   },
   "132547": {
     "name": "흑막 요그사론",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/BE_009.png"
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/132547.png"
   },
   "132548": {
     "name": "요그사론의 두뇌",

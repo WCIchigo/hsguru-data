@@ -19292,7 +19292,7 @@
     "attack": null,
     "health": null,
     "text": "캐릭터에게 <b>천상의 보호막</b>을 부여합니다. <i>(음료 3잔 남음!)</i>",
-    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/VAC_916.png",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/106433.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/1c62ea18a4d70a0cc3975cbb64709611cd3eee258a481502106879d3c3e1b219.png"
   },
   "106450": {
