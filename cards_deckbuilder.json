@@ -102199,7 +102199,7 @@
     "minionType2": null,
     "spellSchool": null,
     "keywords": "속공",
-    "text": "내 영웅이 공격한 후에, <b>속공</b> 능력이 있는 2/2 정령을 둘 소환합니다.",
+    "text": "내 영웅이 공격한 후에, <b>속공</b> 능력이 있는 2/1 정령을 둘 소환합니다.",
     "flavorText": "눈알팟과 함께, 혁신적인 고대 신 기술의 첨단에 있습니다.",
     "attack": 2,
     "health": 2,
@@ -102209,7 +102209,7 @@
       131302
     ],
     "cardId": "BE_349",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/93333674073ab7f26d9c3872e0d108cb2d22227e0a0b6d65f1ca40dba8d21a2d.png",
+    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/BE_349.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/ac94c7dcab3f17fc7aaa131762a1bc5ba9c4325470f4280661b859aafc1a94a3.png",
     "isStandard": true
   },
@@ -108281,39 +108281,6 @@
     "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/42691fc1882f9267ceaa99dd50d3e561c6995cdf529beb173e9ed001d2c45fce.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/aeadfef46194ea5239bc2d2ce14542dc2ff39ce58a6d7a92d7f7c93da26537c0.png",
     "isStandard": false
-  },
-  {
-    "id": 132663,
-    "name": "비전 문장",
-    "enname": "Arcane Seal",
-    "manaCost": 4,
-    "classId": 2,
-    "classIds": null,
-    "rarityId": 4,
-    "cardSetId": 1941,
-    "setName": "이벤트",
-    "cardType": "주문",
-    "minionType": null,
-    "minionType2": null,
-    "spellSchool": "비전",
-    "keywords": null,
-    "text": "빈 마나 수정을 얻습니다. 게임이 시작됐을 때 내 덱에 크툰이 있었다면, 크툰의 능력 중 하나를 선택하여 발동시킵니다.",
-    "flavorText": "내가 비전 문장의 힘을 보여 주려고 이 무덤을 반으로 갈랐다!",
-    "attack": null,
-    "health": null,
-    "runeCost": null,
-    "collectible": true,
-    "childIds": [
-      132345,
-      132344,
-      132343,
-      132342,
-      132349
-    ],
-    "cardId": "BE_EVENT_106",
-    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/ko/132663.png",
-    "cropImage": "https://art.hearthstonejson.com/v1/tiles/BE_EVENT_106.png",
-    "isStandard": true
   },
   {
     "id": 46654,
@@ -134115,6 +134082,39 @@
     "isStandard": true
   },
   {
+    "id": 132663,
+    "name": "비전 문장",
+    "enname": "Arcane Seal",
+    "manaCost": 5,
+    "classId": 2,
+    "classIds": null,
+    "rarityId": 4,
+    "cardSetId": 1941,
+    "setName": "이벤트",
+    "cardType": "주문",
+    "minionType": null,
+    "minionType2": null,
+    "spellSchool": "비전",
+    "keywords": null,
+    "text": "빈 마나 수정을 얻습니다. 게임이 시작됐을 때 내 덱에 크툰이 있었다면, 크툰의 능력 중 하나를 선택하여 발동시킵니다.",
+    "flavorText": "내가 비전 문장의 힘을 보여 주려고 이 무덤을 반으로 갈랐다!",
+    "attack": null,
+    "health": null,
+    "runeCost": null,
+    "collectible": true,
+    "childIds": [
+      132345,
+      132344,
+      132343,
+      132342,
+      132349
+    ],
+    "cardId": "BE_EVENT_106",
+    "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/temp_img/ko/132663.png",
+    "cropImage": "https://art.hearthstonejson.com/v1/tiles/BE_EVENT_106.png",
+    "isStandard": true
+  },
+  {
     "id": 43483,
     "name": "비전 폭군",
     "enname": "Arcane Tyrant",
@@ -136459,38 +136459,6 @@
     "cardId": "TIME_700",
     "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/313d1a05bf1ca15882c9ef7d3b5bf74cd96b0e8c59fb9aa40d273c5b25566812.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/50d28c22853d9f54ceb295d52ca404a2430b3410145bbb45af663fa01fb82e58.png",
-    "isStandard": true
-  },
-  {
-    "id": 120805,
-    "name": "시간제독 후크테일",
-    "enname": "Time Adm'ral Hooktail",
-    "manaCost": 5,
-    "classId": 7,
-    "classIds": null,
-    "rarityId": 5,
-    "cardSetId": 1957,
-    "setName": "시간의 길 너머로",
-    "cardType": "하수인",
-    "minionType": "해적",
-    "minionType2": [
-      "용족"
-    ],
-    "spellSchool": null,
-    "keywords": "전투의 함성",
-    "text": "<b>전투의 함성:</b> 상대편에게 0/8 상자를 소환해줍니다. <i>동전이 가득 든 걸로요!</i>",
-    "flavorText": "용족 해적이 가장 즐겨 하는 운동은? 보물 상자 점프입니다.",
-    "attack": 4,
-    "health": 6,
-    "runeCost": null,
-    "collectible": true,
-    "childIds": [
-      120806,
-      1746
-    ],
-    "cardId": "TIME_713",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/49109742f1cee11ef6a9c7af922026a7340405eaa9aa6aeb93a0c7baab897c06.png",
-    "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/9d8aade331febec772d86bc7d8cd48b3220b52eacc169d99fdf9db64d45539bf.png",
     "isStandard": true
   },
   {
@@ -153129,6 +153097,38 @@
     "cardId": "TIME_714",
     "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/3a27f1504574755b9dc39fbea9ac52997e58b7a2781fb866417c9cf726ec9d9a.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/575175819af1b22e2dab4de82c6d59148c872bd893d608f4429dbb957cfd4c8f.png",
+    "isStandard": true
+  },
+  {
+    "id": 120805,
+    "name": "시간제독 후크테일",
+    "enname": "Time Adm'ral Hooktail",
+    "manaCost": 6,
+    "classId": 7,
+    "classIds": null,
+    "rarityId": 5,
+    "cardSetId": 1957,
+    "setName": "시간의 길 너머로",
+    "cardType": "하수인",
+    "minionType": "해적",
+    "minionType2": [
+      "용족"
+    ],
+    "spellSchool": null,
+    "keywords": "전투의 함성",
+    "text": "<b>전투의 함성:</b> 상대편에게 0/8 상자를 소환해줍니다. <i>동전이 가득 든 걸로요!</i>",
+    "flavorText": "용족 해적이 가장 즐겨 하는 운동은? 보물 상자 점프입니다.",
+    "attack": 4,
+    "health": 6,
+    "runeCost": null,
+    "collectible": true,
+    "childIds": [
+      120806,
+      1746
+    ],
+    "cardId": "TIME_713",
+    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/TIME_713.png",
+    "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/9d8aade331febec772d86bc7d8cd48b3220b52eacc169d99fdf9db64d45539bf.png",
     "isStandard": true
   },
   {
@@ -179533,38 +179533,6 @@
     "isStandard": true
   },
   {
-    "id": 132547,
-    "name": "흑막 요그사론",
-    "enname": "Mastermind Yogg-Saron",
-    "manaCost": 9,
-    "classId": 12,
-    "classIds": null,
-    "rarityId": 5,
-    "cardSetId": 1994,
-    "setName": "검은 제국의 지배",
-    "cardType": "하수인",
-    "minionType": null,
-    "minionType2": null,
-    "spellSchool": null,
-    "keywords": "전투의 함성 고대 신",
-    "text": "<b>고대 신</b>, <b>전투의 함성</b>: 내 턴을 끝냅니다. 요그사론이 나를 대신해서 한 번 더 턴을 진행합니다. <i>(게임당 1회만 가능)</i>",
-    "flavorText": "\"이장땜\" + \"론미미\"",
-    "attack": 7,
-    "health": 5,
-    "runeCost": null,
-    "collectible": true,
-    "childIds": [
-      132548,
-      132549,
-      132550,
-      132551
-    ],
-    "cardId": "BE_009",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/3cea077195c4cc8e11d8bb8c6b52bc0c7bd9aa46f7c6bb11430c2ff036701974.png",
-    "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/726158ebc11b72abc356272d93b8f82bebfefa3e8e88cf718c2ffe42a5035306.png",
-    "isStandard": true
-  },
-  {
     "id": 42598,
     "name": "흑요석 석상",
     "enname": "Obsidian Statue",
@@ -182153,6 +182121,38 @@
     "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/41bc257c02adc2caa31fb3d851ce759207b1a6a3d9428e859ca3b7afd120a999.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/fbed4d6dfdcbef2a56d08d6cc5f4d51f2794c8b058861a30b566623d272f8085.png",
     "isStandard": false
+  },
+  {
+    "id": 132547,
+    "name": "흑막 요그사론",
+    "enname": "Mastermind Yogg-Saron",
+    "manaCost": 10,
+    "classId": 12,
+    "classIds": null,
+    "rarityId": 5,
+    "cardSetId": 1994,
+    "setName": "검은 제국의 지배",
+    "cardType": "하수인",
+    "minionType": null,
+    "minionType2": null,
+    "spellSchool": null,
+    "keywords": "전투의 함성 고대 신",
+    "text": "<b>고대 신</b>, <b>전투의 함성</b>: 내 턴을 끝냅니다. 요그사론이 나를 대신해서 한 번 더 턴을 진행합니다. <i>(게임당 1회만 가능)</i>",
+    "flavorText": "\"이장땜\" + \"론미미\"",
+    "attack": 7,
+    "health": 5,
+    "runeCost": null,
+    "collectible": true,
+    "childIds": [
+      132548,
+      132549,
+      132550,
+      132551
+    ],
+    "cardId": "BE_009",
+    "img": "https://art.hearthstonejson.com/v1/render/latest/koKR/512x/BE_009.png",
+    "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/726158ebc11b72abc356272d93b8f82bebfefa3e8e88cf718c2ffe42a5035306.png",
+    "isStandard": true
   },
   {
     "id": 38505,
