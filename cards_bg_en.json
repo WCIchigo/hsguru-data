@@ -20,13 +20,13 @@
     "img": "a5aed563a7a1a2e3362989037dad099ebe661aa4d2df7548c7259bc386fa4e39"
   },
   "57633": {
-    "img": "68c3d150469db4f2b6d3c882dc705c7699ad2bb5034a4e657259d712ed79de5b"
+    "img": "f182814c943d93c746d207d05fdf1bf0855ca2fc630fa8f01cf9d3515de7a5e4"
   },
   "57634": {
     "img": "f88f62662fa97e5b28aec4eb14ff7de12baaf9ff320b6fa527965b208452dc83"
   },
   "57635": {
-    "img": "0d06e5cfacac92df9ac1e80ac9795c1660e5d29a1ab5fd0437ab6e398cecd7bf"
+    "img": "3188973241d7a19cfe7531c23c10117d08001c9179ff07009148e3d764dc1fd6"
   },
   "57891": {
     "img": "da8a22dde29d34d646636aef3d9a011cb190269b4c2ccde27b5ec889369e11c6"
@@ -44,7 +44,7 @@
     "img": "e34128982297fbb0ec49b0094e03a0d841971bc7fdcb5d75c9045500b365fb43"
   },
   "57944": {
-    "img": "2198a9633db594969293d34d84534e4f096726de3b0afe5a5efbb6c4b6d4dafa"
+    "img": "5d4c6ec77b61ffdd3842e83dc6631cfa3b8ed743b1a118d6cfb146920aa66c08"
   },
   "57945": {
     "name": "Stay Frosty",
@@ -82,7 +82,7 @@
     "img": "6ed31e5bb4b94def120d9a81abb352d3b9f8ab7d40108c47c96769185b069aff"
   },
   "58044": {
-    "img": "4755bc5d8d61ab555dd4a7d8913b7f42fa0d8e42373f061f518ebc3d23c06613"
+    "img": "3c0f1fee0b64da7084cd053d946d275b47993d7e168638fb0ef8a258e8c79f6b"
   },
   "58435": {
     "img": "e9e5e00917ba36d4b6b0cab0ff32c668f42a7f62cba54720ce74bf59a7360305"
@@ -91,7 +91,7 @@
     "img": "680d13bcf92be54a82ef1549f2d8ac33785b44c5c16e77782209b3665fc45571"
   },
   "58535": {
-    "img": "755f8f83429c50fbd372c750569965a8af4a723d462fae6e7a3be848299c455d"
+    "img": "9d1e4d180a036fe39c4b342fef604a2ea9ad1635b033003334f804eab1a25793"
   },
   "58537": {
     "name": "Temporal Tavern",
@@ -144,7 +144,7 @@
     "img": "5e336b792f9fc141dc1b735edf5c6c63000d7d74ac824e9c2b7f9d2aa997d56b"
   },
   "59831": {
-    "img": "e295b61232676e2aecbfcff07d1aeac492cc71dfdd093fb667d1883b88161134"
+    "img": "cc0262c3eda340ea184cc0dc6ad74ee0e0d663cf94c1e5f328a81fa4cd34ee9e"
   },
   "59832": {
     "name": "Brick by Brick",
@@ -183,8 +183,8 @@
     "text": "<b>Deathrattle:</b> Summon plain copies of your first 2 Mechs that died this combat."
   },
   "59955": {
-    "img": "93dcfb095f34e43cf7ae70690a1d3a3aa6e74052218fb24239a69331871411f0",
-    "text": "<b>Deathrattle:</b> Your Beasts have +5/+5 this game <i>(wherever they are)</i>."
+    "img": "c259ac229aab05a59d097f404271ee2babdb1e8746f9569d8937c4fcc531a459",
+    "text": "<b>Deathrattle:</b> Your Beasts have +6/+6 this game <i>(wherever they are)</i>."
   },
   "60028": {
     "img": "3c50d46680c38d695e1a04f4fa711af37215b4f66a1d51d75f30244be459e551",
@@ -194,7 +194,7 @@
     "img": "9b2ed65f1e26cb2162dade35e0ece32985489b6e726acb2b4ccb60dd6f46e8da"
   },
   "60212": {
-    "img": "09d845c9930b4f40fa08de8480ae1253d95b0ef889011208cf3a443ce116343c"
+    "img": "184701a2d3e6c22b16f8d8aeca04a80e3b50a9244e42b7d5c66a146421398b5d"
   },
   "60213": {
     "img": "fdfd53a0300611df632e577b5ca8d39ab73b033c6790738d1718a9f347808810"
@@ -257,8 +257,8 @@
     "img": "1872b5c9180c4e47214aaebf5868520624eb93e0cf101635d09a459ea4685124"
   },
   "60630": {
-    "img": "141690cdca19b7c97040da673c70f423ac51789ec974a2747e173f500b5aef9b",
-    "text": "After you trigger a <b>Battlecry</b>, give your Dragons +2/+2."
+    "img": "d50142235abf6a4345a5af3f6a3a4ab6720794e861f1bed92dc571f11b9f3960",
+    "text": "After you trigger a <b>Battlecry</b>, give your Dragons +3/+3."
   },
   "60922": {
     "name": "King of Dragons",
@@ -273,7 +273,7 @@
     "img": "558412e0ae7ee16d0574bdd717cc577d4a2bf0832a50bfb02a6cad60d49e6a93"
   },
   "61488": {
-    "img": "ba694abed12cb8aba9e0ef10323b9e25427a731c5cf450c77db730aad88e6c5b"
+    "img": "8a29d170b032515c2309acb633fac29796b2df3bec08e474a5c82068f6a4f070"
   },
   "61489": {
     "img": "52fce35e3f7585600ee1f0bd14313d10dc0a6cd9a9d261383b339ae131cbcad6"
@@ -294,7 +294,7 @@
     "img": "501f26bc1117d295a4bb32247203e11b522314f21f2fe396467253954924b9fd"
   },
   "61910": {
-    "img": "590505c51463b8a5454cad048b73152ebaa37c5b86f1a45adf1f1b307e04dde7"
+    "img": "498c5be4b345179107597b411499ffbadbff6b65356889072b893a4ed8c35e69"
   },
   "61912": {
     "img": "dac3e003f49edf666520268175e76f3d8940fd1b30f620ebbf35b469da8c5928"
@@ -319,7 +319,7 @@
     "text": "<b>Divine Shield</b> Whenever you summon a Mech during combat, gain +2 Attack and <b>Divine Shield</b>."
   },
   "62230": {
-    "img": "9181c3af318a4b6f111f1afa7f89d9cab4c11cc566880d0539d11768a355776d",
+    "img": "fe34d6111e50334efc27a9f507f136da81c6ec3bcb4e8772f6482af52dadc3fc",
     "text": "<b>Rally:</b> Trigger your left-most <b>Deathrattle</b> <i>(except this minion's)</i>."
   },
   "62242": {
@@ -488,7 +488,7 @@
     "img": "cc7caa9cad3fc02878ac43a2ce8713ab97427e220b949c7277a1262eabf2233d"
   },
   "67553": {
-    "img": "dc689b9c9ef0523daab423b78d81bb2b2482db5ffa34cc4f8f6e157878d3c67a"
+    "img": "3ae9eece8972854cc85738860445a969f082fd1b741f7e1376e719ee341d8f5f"
   },
   "67554": {
     "name": "Sprout It Out!",
@@ -514,7 +514,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG20_100_G_triple.png"
   },
   "70157": {
-    "img": "17c49e49315b30b4272af364508b6781f3a8bc6f42007060ad6f2486c777ecaa",
+    "img": "a59726e6d697851f9506dd44df817ffaea148053f761f127f5b0760929c88038",
     "text": "<b>Rally:</b> Get a <b>Blood Gem</b>."
   },
   "70161": {
@@ -546,7 +546,7 @@
     "img": "da1f109889b8937013738446d4f63aafe387d4bf9236cd6d8bf8e5ea27b29e38"
   },
   "70838": {
-    "img": "ab372e45722fc52f89107c805953fc1d1baf1117a6fcbadb5eb036a51cb08d57"
+    "img": "e6c69ad28c4b66db084fa94a2d9c631097566efabe8d454605c58dde2fcd04c7"
   },
   "70956": {
     "img": "99e34da4df417e465c2dfa1fd9d64ab7801cb9f578f150fb3d9a68f80eae7232"
@@ -613,7 +613,7 @@
     "img": "4f1be4931392e41fc8f2f7ff95535071fe766449927998c49f3b6187a48ef54e"
   },
   "74646": {
-    "img": "bfd091318e5569280e39ecc5baefcb3e25803712616d965de26433d3841ae72d"
+    "img": "631bc0ba9e57200e369b4e715c0dcbf0eaf7fc697eb082a6163f4e7fd013f480"
   },
   "75702": {
     "img": "4c24bdeae005097cbe9a5adc2bb8941769904c1f6a0f89e58a9dd160c09d97be"
@@ -1068,7 +1068,7 @@
     "img": "5e1307f7525de38e8e0f22d48070d03554b13ca7e5b4bf9315249a6dc341ed58"
   },
   "82110": {
-    "img": "5e30179bb33d709c38dbf5bc616fe0c2803c6f904c86ca54b8b7576d20ee3c0e"
+    "img": "87acd3b8be65dbe6e97f39c34313c0ce27530f7443a25c3666de1a8aab635500"
   },
   "82114": {
     "name": "Broodmother",
@@ -1147,7 +1147,7 @@
     "text": "<b>Quest:</b> Add cards to your hand."
   },
   "89293": {
-    "img": "42fe13acfe1cf3beba1ddac7d03e34ab34a967092381b4a6a5ab2814be231210",
+    "img": "6733fc82eb04f5cb08af0f8032ded1365590331cc185ac0a6bd90e78c950d5e9",
     "text": "Don't bother asking her for drinks. She will never serve."
   },
   "89294": {
@@ -1223,7 +1223,7 @@
     "img": "098d7f1e55b71cbf8e4e56346c56342a5ffe18acbdec9d88ec4b5fa5040d9156"
   },
   "92397": {
-    "img": "4fe21f2f69f26b63187664020b8b47e15b1ccbea850dd731be96b2c70db0c769",
+    "img": "15477c89bb6d3fce179bc79135c359a965ac716ea3781f50276651f35adf06c7",
     "text": "At the end of your turn, give your Dragons + /+ and improve this."
   },
   "92406": {
@@ -1318,8 +1318,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG25_022_G_triple.png"
   },
   "95286": {
-    "img": "de43ac8e4270fd3e6cc0604524384bc28bda80617de35b813f68fc473e5c9c80",
-    "text": "<b><b>Divine Shield</b>, <b>Windfury</b> Rally:</b> Remove all <b><b>Bonus Keyword</b>s</b> from the target."
+    "img": "4c5be899f18c1fa1754c1477aa139e9a0024d37d83dc19d2451d95bee5727164",
+    "text": "<b><b>Divine Shield</b>, Windfury</b> <b>Rally:</b> Remove <b>Taunt</b>, <b>Reborn</b>, and <b>Resilient</b> from the target."
   },
   "95287": {
     "name": "Sin'dorei Straight Shot",
@@ -1519,8 +1519,8 @@
     "img": "235a17ec2e74e63455790d3865a7542c4f803bed0a1fdc586312f95606350597"
   },
   "98889": {
-    "img": "00de475f7b832c8e0330b508ddaaa888f55cbaa455e7aec1f40d3de31adb7195",
-    "text": "Whenever you spend 5 Gold, give your Pirates +1/+ . <i>(5 Gold left!)</i>"
+    "img": "44837feee9e0f6d5c210a170321f9fcdaf7164bcb5f9aa197ae8aff528021485",
+    "text": "Whenever you spend 5 Gold, give your Pirates +1/+0. <i>(5 Gold left!)</i>"
   },
   "98890": {
     "name": "Gunpowder Courier",
@@ -1535,8 +1535,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG26_159_G_triple.png"
   },
   "98939": {
-    "img": "e6ec1a8f4036983ee4036c71e6c2267def829b1e02e21d4e96ce3887e83871b3",
-    "text": "<b>Start of Combat:</b> For the rest of this combat, your Beasts have +1 Attack."
+    "img": "c3271862d7c4c66bbac8f57371400fd828f45ed99fe9fe6f98d4a1c97dcba808",
+    "text": "<b>Start of Combat:</b> For the rest of this combat, your minions have +1 Attack."
   },
   "98941": {
     "name": "Humming Bird",
@@ -1563,8 +1563,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG26_354_G_triple.png"
   },
   "99011": {
-    "img": "6d5e498103a8083933bf0747eb1ef3effa331b01a1a8d93c1684bec888fda2bb",
-    "text": "<b>Battlecry:</b> Give a Pirate + Health. <i>(Improved by each Gold you spent this turn!)</i>"
+    "img": "70d216ec3a158fcc61ab5d8ce5ec3a512c8d65794dde0c3f381d35d4eba0f213",
+    "text": "<b>Battlecry:</b> Give a Pirate +0 Health. <i>(Improved by each Gold you spent this turn!)</i>"
   },
   "99012": {
     "name": "Lovesick Balladist",
@@ -1630,7 +1630,7 @@
     "text": "Give a minion + Attack. Give a minion + /+ ."
   },
   "100601": {
-    "img": "eb31283e7344d34c4aff3c90650aeae6a7ecdeda3c1777f28f6319365ea55e0a",
+    "img": "ebcfb3ec3e8961a07b66d9d5b654babc4130e934ecef59fea63de9cd0bde1e92",
     "text": "Choose a friendly minion from Tier 4 or below. Make it Golden."
   },
   "100899": {
@@ -1646,8 +1646,8 @@
     "text": "Choose a minion. <b>Refresh</b> the Tavern with minions of its type."
   },
   "100949": {
-    "img": "d23e0b1f82af26541bf8b0bebeac39e65a41b6b92777d0d44633694389a04e51",
-    "text": "After your hero takes damage, rewind it and give this + Health."
+    "img": "12a167f5c7bbc79de7e24e1ff2847f681af756b432a7ccd3cbe5f93b80ebefee",
+    "text": "After your hero takes damage, rewind it and give this +0 Health."
   },
   "100950": {
     "name": "Soul Rewinder",
@@ -1810,7 +1810,7 @@
     "text": "Start with 'Whodunit?' as your second Hero Power."
   },
   "103477": {
-    "img": "ac54b6c5a46020754983d77fc367cb644e41bba67743f6cca94fbc0c85ac5edd",
+    "img": "c251d0a3c07438951b02cf2b0c49050ae91ca1a2ec771f66f809958231629d09",
     "flavor": "Meetings always reach quorum when they're led by Thorim."
   },
   "103500": {
@@ -2297,8 +2297,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BGDUO_125_G_triple.png"
   },
   "108432": {
-    "img": "9de2d7e4f5ea86e02b6953c94d1a5f416b0ec464c6a3d01e0f6d995f8ddac848",
-    "text": "Has +3/+2 for each other Ancestral Automaton you've summoned this game <i>(wherever this is)</i>."
+    "img": "df04ccf3618fda7409e63b59e6c9ce556e9abe2d0fe51058ac14f7cd7d330859",
+    "text": "Has +4/+2 for each other Ancestral Automaton you've summoned this game <i>(wherever this is)</i>."
   },
   "108435": {
     "name": "Ancestral Automaton",
@@ -2469,8 +2469,8 @@
     "text": "Get a Faceless Manipulator."
   },
   "111387": {
-    "img": "c24e78e8dde5949c05a77e0b5ba474595866923b4765f7770136853cc252ff72",
-    "text": "When you have Gold, get a random Golden Tier 5 minion. <i>(Once per game.)</i>"
+    "img": "31c157cef552a2009be64ac6c0884c22bea606808714dfe992934469659e7cb1",
+    "text": "When you have 0 Gold, get a random Golden Tier 5 minion. <i>(Once per game.)</i>"
   },
   "111399": {
     "img": "86b9888ab6677c43da1800ed2e244203cee4d22efa027acc0dc1041769fba01a",
@@ -2654,8 +2654,8 @@
     "text": "Gain 3 Gold. The Tavern no longer offers cards from Tier 1 or Tier 2."
   },
   "113102": {
-    "img": "781faed4c2ceed1513f6b7d456458ccdbad6f93c523350877cba011bd888c428",
-    "text": "After you spend Gold, cast Shiny Ring. <i>(7 Gold left!)</i>"
+    "img": "05964a40e9e6b814ad1fb98a84bb81df1f6602ac4f6a7af5aaa6f002c191a796",
+    "text": "After you spend 0 Gold, cast Shiny Ring. <i>(7 Gold left!)</i>"
   },
   "113103": {
     "img": "f5f7d61aeaeb026e3a0b39ffa8bfc2e4505bda2744493aa75a7e3f0f28a127eb",
@@ -2682,8 +2682,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG30_123_G_triple.png"
   },
   "113156": {
-    "img": "236a763197a21701974268e888ae1299fc38b2543348d03c0a703a4de0b0ce72",
-    "text": "Whenever you summon an Undead, gain +2/+2 permanently. <i>(+6/+6 if it doesn't fit!)</i>"
+    "img": "2b1e00a7ab886729c10aa2a6b019bb496134b688a7b8f90a86913fc80acf0d8c",
+    "text": "Whenever you summon an Undead, gain +3/+3 permanently. <i>(+9/+9 if it doesn't fit!)</i>"
   },
   "113157": {
     "name": "Thundering Abomination",
@@ -2753,8 +2753,8 @@
     "text": "Choose a minion. Transform it into a random minion of a higher Tier. It keeps its stats."
   },
   "114379": {
-    "img": "c023d32543d0619c534697b43b7398d93210d312d5ee5e7e4fba6de739aad28a",
-    "text": "Whenever you would summon an excess minion, give your minions +2/+2 permanently."
+    "img": "5d3f5e1fe67da8397a486f794810f8b4fecaa5cb5dd5f92fb195508cd1070507",
+    "text": "Whenever you would summon an excess minion, give your minions +3/+2 permanently."
   },
   "114380": {
     "name": "Catacomb Crasher",
@@ -2837,8 +2837,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG31_148_G_triple.png"
   },
   "116023": {
-    "img": "fafdf7e377b4154ce84f225b2b1651532104702ac070b3d5e64c8356a92acf6e",
-    "text": "<b>Battlecry:</b> Cast Echoing Roar on a friendly Dragon."
+    "img": "252c436dea7377aff4db60acdd37c8e10afac59a7d77f6af8274652e5fa67d63",
+    "text": "<b>Battlecry:</b> Cast Echoing Roar on a friendly minion."
   },
   "116024": {
     "name": "Reverber Drake",
@@ -2885,7 +2885,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG31_816_G_triple.png"
   },
   "116920": {
-    "img": "7271c5d7cc6abd3714cd928b0e480dd4bd6c9b5bd216c9afb95be6ff7b21d047"
+    "img": "5ebb01233c47e2f03c33ee93fe39987cd167cf27ab47c78f32cdbd96b892514c"
   },
   "116921": {
     "name": "Wisdom of Ancients",
@@ -2951,8 +2951,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BGDUO31_207_G_triple.png"
   },
   "117359": {
-    "img": "fc74c454240e72b1f5345ab2489ec6a4e884241551f4ba621d0e6ce6d476aa56",
-    "text": "<b>Magnetic</b> Has +3/+ for each time your team has <b>Passed</b> this game <i>(wherever this is).</i>"
+    "img": "8f5310b6fd452712dbe2ad0ff734c45cace153f527c0150ddd41d3523e4b2903",
+    "text": "<b>Magnetic</b> Has +3/+0 for each time your team has <b>Passed</b> this game <i>(wherever this is).</i>"
   },
   "117360": {
     "name": "Transport Reactor",
@@ -3010,7 +3010,7 @@
   },
   "117667": {
     "img": "4c405587467e3e1b2ae2fd61a6a51e6035572ef86cdf1fd54635188df71261a2",
-    "text": "When you sell this, give your minions + Health. Improve your future Ballers."
+    "text": "When you sell this, give your minions +0 Health. Improve your future Ballers."
   },
   "117668": {
     "name": "Snow Baller",
@@ -3101,10 +3101,10 @@
     "text": "Become a copy of your teammate's Greater <b>Trinket</b>."
   },
   "118509": {
-    "img": "8d7aa28058e00012c4e260fdba758d271e7d6016a2ed201e102937cb98e4b19f"
+    "img": "9f96f8fcd6fbfdbfb45b2309f0cb68c96d609d9c18daada7465fa0b6eaaccf0a"
   },
   "118510": {
-    "img": "82eaa9c8dd309cb185b597515338fdb6074e4ba2d9d3993394945eaeaed8ba13"
+    "img": "135deeeca01c28f5232264dcd7a42b9f4e2dff0d24c43e5ca1c36d701f79101c"
   },
   "118669": {
     "img": "df5975de432be84469e8271e89d3adafa202cbc4a1a9bb06618f43b3551a3c79",
@@ -3267,7 +3267,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG31_HERO_802pt7.png"
   },
   "119994": {
-    "img": "b5349a37aafbf6bf3b20c08f8b29fd72340ebbb9dbb5b810aad3c6a79445ff9b",
+    "img": "8218445eb4b50d2c055ec86c8c1602b3c3d4982440f8292efae79b47a7a53869",
     "text": "At the end of your turn, give adjacent minions +2 Attack. Repeat for each friendly Golden minion."
   },
   "119995": {
@@ -3283,7 +3283,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG32_236_G_triple.png"
   },
   "120025": {
-    "img": "4ae49212edc5fa64700871f9274374e9323bd401151ed27d780701c221326771",
+    "img": "99a380f2c203c72aee0448be124065978630571986823c5dddf88f32c5d942df",
     "text": "<b>Magnetic</b> <b>Deathrattle:</b> Summon an Ancestral Automaton."
   },
   "120026": {
@@ -3323,8 +3323,8 @@
     "text": "Make the next you buy Golden. Gain 5 free <b>Refreshes</b>."
   },
   "120160": {
-    "img": "a5ff51ca678ec58693721867800ee3cf849e9c2dbf00afbfd3e506775e51a55b",
-    "text": "Your Tavern spells give an extra +1/+1. After you cast Tavern spells from hand, improve this. <i>(5 left!)</i>"
+    "img": "7f437f4e514a87fc2dce4d2b9e323372bfe2a58412a7e3382b750b9003a4245c",
+    "text": "Your Tavern spells give an extra +1/+1. After you cast 0 Tavern spells from hand, improve this. <i>(5 left!)</i>"
   },
   "120213": {
     "img": "1315731e42cd0fb7ef3af8b018c3d782d6e7257bd9d24cca7ff35d176d5b1147",
@@ -3551,7 +3551,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG31_HERO_801ptj2.png"
   },
   "120358": {
-    "img": "4e36b7096c33a6a86098c74678538e6995d82e0d49674678a37106994315b844"
+    "img": "ba5f938a43c67db154a8b696b898ea29d1aaa10e4caa809271f739c7530dc786"
   },
   "120359": {
     "name": "Larva",
@@ -3661,7 +3661,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG32_332_G_triple.png"
   },
   "120689": {
-    "img": "1f9386af0720649976825c2d0392d878f3ccf31645742ae871c60c26151abd75",
+    "img": "dbd2f504327af20de2e31ba22a546247c483ba2cad8f29db3c2b263b0a280fa4",
     "text": "<b>Taunt</b> <b>Battlecry and Deathrattle:</b> Get a Seafood Stew."
   },
   "120690": {
@@ -3725,8 +3725,8 @@
     "text": "Whenever a friendly Beast attacks, give it +4 Attack and permanently improve this."
   },
   "120939": {
-    "img": "236b5fa73ca824cb6e797ab4604f24479403e58892355b1672c6a4ce14bbd352",
-    "text": "After you spend Gold, give your Pirates +7/+7 and improve this. <i>(7 Gold left!)</i>"
+    "img": "b19e1a3df7f16c5bbfbbd69b2ceea729dac60d7d665743742c0527688e89e4ef",
+    "text": "After you spend 0 Gold, give your Pirates +7/+7 and improve this. <i>(7 Gold left!)</i>"
   },
   "120940": {
     "img": "b9dc3ce5805dc85a57fe625a59896c63fa286387c7e79a6724efced44791b158",
@@ -3797,8 +3797,8 @@
     "text": "Whenever you cast a Tavern spell, give the left-most minion in your hand and warband +3/+3."
   },
   "121335": {
-    "img": "cb44ca14a455119417425b5ec1ede83c922085f9c6502a3c86e8bb37e1b0f3ab",
-    "text": "Your Tavern spells give an extra + /+1. <i>(+2/+1 can be earned endlessly!)</i>"
+    "img": "dd26db14c9cab1d79f8492a1c787d002a74015fdf3bdd27d22f88ae95034905b",
+    "text": "Your Tavern spells give an extra +0/+1. <i>(+2/+1 can be earned endlessly!)</i>"
   },
   "121508": {
     "img": "b1c84efe3d94d748d0b42ebabbfb6ca77d2bbb5def5f9e4b7f6d043c8165b2ba",
@@ -3817,8 +3817,8 @@
     "text": "<b>Discover</b> two Tier 6 minions. Set their stats to 30/30."
   },
   "121687": {
-    "img": "021ab03177e7e17831e591491440583b9f65bb9be56d5051621af4ca8b0ad21f",
-    "text": "After your hero takes damage, rewind it and give minions in the Tavern +1/+2 this turn."
+    "img": "b07264972c2cdcb9a8631c29daa072e1ded70ba53f93d91f7364cdbf896eabf2",
+    "text": "After your hero takes damage, rewind it and give minions in the Tavern +1/+1 this turn."
   },
   "121688": {
     "name": "Ashen Corruptor",
@@ -3905,8 +3905,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG33_893_G_triple.png"
   },
   "122516": {
-    "img": "75bb8bd2502254fcb29c8bbf3e6996971865bef1f95e9a6479c8966ead3b52cf",
-    "text": "After you spend Gold, get a random <b>Bounty</b>. <i>(9 Gold left!)</i>"
+    "img": "5802e1bffca09e51967e724fd97e73486cef4ddcbb3d4fb11b518682df79d703",
+    "text": "After you spend 0 Gold, get a random <b>Bounty</b>. <i>(10 Gold left!)</i>"
   },
   "122517": {
     "name": "Sky Admiral Rogers",
@@ -3993,11 +3993,11 @@
     "text": "<b>Discover</b> a Tier 1 minion."
   },
   "122899": {
-    "img": "59a50dc3258d5f040ca7fb773639cf08285607251423a88d4974432abdbdc255",
-    "text": "Give your minions with <b>Divine Shield</b> + Attack. Give your minions with <b>Divine Shield</b> + /+ ."
+    "img": "8f103ad7632f86f1c28837cfa897b0b9302decf29131778dfbdfb93cebb559ce",
+    "text": "Give your minions with <b>Divine Shield</b> + /+ ."
   },
   "122921": {
-    "img": "a6f74044d92d0cbd974317c8ae3f3b480dba7f97365d6b13d79e4f1f59e07da4",
+    "img": "6421792b4ce1d559ea75b6d44f62a3cd4ed709e26c13baa99b39a049d13a8238",
     "text": "Whenever you cast a Tavern spell, give your Pirates +3/+2."
   },
   "122922": {
@@ -4056,8 +4056,8 @@
     "text": "Fill your hand with Tavern Dish Bananas. Your Tavern spells give an extra +3/+3 this game."
   },
   "126169": {
-    "img": "53218e601f143691f08973bc19085e307e63ea91c73ddbf80d3a909fd8a909ca",
-    "text": "<b>Deathrattle:</b> After the Tavern is <b>Refreshed</b> this game, give a random minion in it +4/+4."
+    "img": "958c560c4131bfd34dd57ec0a272f83e7e958c4c5521685eea22dc93d0d98b63",
+    "text": "<b>Deathrattle:</b> After the Tavern is <b>Refreshed</b> this game, give a random minion in it +6/+6."
   },
   "126170": {
     "name": "Waveling",
@@ -4065,7 +4065,7 @@
   },
   "126173": {
     "img": "d319cf4387cf2f472a045968ab0812e154f25fa09789884297d04d5ce6937284",
-    "text": "After you spend Gold, cast Easterly Winds. <i>(7 left!)</i>"
+    "text": "After you spend 0 Gold, cast Easterly Winds. <i>(7 left!)</i>"
   },
   "126174": {
     "name": "Air Revenant",
@@ -4133,16 +4133,16 @@
     "flavor": "To be a cool cat in Gadgetzan, you gotta have bling."
   },
   "126351": {
-    "img": "4ecdbf63096b582fcee9a55c2fae1c280c2c993d2068cf34f8e1dc911b1f7fc3",
-    "text": "<b><b>Taunt</b>.</b> <b>Deathrattle:</b> Give a random minion in your hand +7/+7 and summon it for this combat only."
+    "img": "ac7b65350fbfe80ea1ec10a4244e4a4952d885227c6f6ddaae9a46b0b8bfd155",
+    "text": "<b><b>Taunt</b>.</b> <b>Deathrattle:</b> Give a random minion in your hand +10/+10 and summon it for this combat only."
   },
   "126397": {
     "img": "df2b797be1de2f3dcfe85b3c4af066c63f797d6df7471b9ef62a1ca70d550ee0",
     "text": "Increase your maximum Gold by 4. Gain 4 Gold."
   },
   "126398": {
-    "img": "0c40d4a558ab5115728a075c277fb313739004e3a1239d20202e150c6208114a",
-    "text": "Choose a minion. <b>Discover</b> a Tier 6 minion to transform it into. Set its stats to 30/30."
+    "img": "ae75cff9115b076fb7b8cc48676eddee52124a1966a8bff7c4f4464bedc3748f",
+    "text": "Choose a minion. <b>Discover</b> a Tier 6 minion to transform it into. Set its stats to 40/40."
   },
   "126399": {
     "img": "fdc6ce36f1d8893a4d947897218f8256b21e258096136e6b8683f9bf75de4f83",
@@ -4157,16 +4157,16 @@
     "text": "Choose a minion. Get a random minion of the same type from Tiers 4, 5, and 6."
   },
   "126451": {
-    "img": "f53d60e33ac940d2822683326578988eba96103cc55d0342deb9fa3031c5e718",
-    "text": "<b>Deathrattle:</b> Your Undead have +2 Attack this game, wherever they are. <i>(+4 if triggered outside combat!)</i>"
+    "img": "50bb8528f2134ffa2aa96727ed25d5b6123d04c0e4038d9f5f4dbcee0fa51457",
+    "text": "<b>Deathrattle:</b> Your Undead have +3 Attack this game, wherever they are. <i>(+6 if triggered outside combat!)</i>"
   },
   "126452": {
     "name": "Plaguerunner",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_690_G_triple.png"
   },
   "126514": {
-    "img": "fda96f928385b64e23b1ce130cf914300cfdb92df3b5e73e464648557ea68e81",
-    "text": "After you play an Elemental, give minions in the Tavern +5/+5 this game."
+    "img": "a79fba3dc06b36a564544c40b8388970f508cd5a4cf64d289d94d8cd2cd4fe35",
+    "text": "After you play an Elemental, give minions in the Tavern +6/+6 this game."
   },
   "126517": {
     "img": "fad4a08a8bf020f29fbea8594a138e9ee90494e66b164b5f0e88c7ebc6b7154a",
@@ -4203,16 +4203,16 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_HERO_001p.png"
   },
   "126548": {
-    "img": "ee63697119ad19278455f251b1df65076eb0df5cb522250b8d358751cf86c36d",
-    "text": "<b>Stealth</b> After you summon a Beast, give it +4/+3. Improves after you cast a spell."
+    "img": "3486b0326cb96f5149388d7095f98a729431fd39e7f733df1d1ee3824977bca4",
+    "text": "<b>Stealth</b> After you summon a Beast, give it +4/+4. Improves after you cast a spell."
   },
   "126558": {
-    "img": "b7991debf528de135f456f173ff3fb4006afdd524b7a932ed0072a8beebd674e",
-    "text": "After you buy a card, give your Demons +4/+4."
+    "img": "ea60b1d933c9f3137a21374cb3cdaed05a2c2e368a5e0f8c77b9b55f86fe7a11",
+    "text": "After you buy a card, give your Demons +5/+5."
   },
   "126560": {
-    "img": "d335101082d2e51ede93d796839dd863fe8359c961eda14db83f1115a80699f0",
-    "text": "After you spend Gold, give minions in the Tavern +3/+7 this game. <i>(7 Gold left!)</i>"
+    "img": "e075829f1a192f4471844e7ffe6902facfd044ec42df7efce7de77ec6aea1c0b",
+    "text": "After you spend 0 Gold, give minions in the Tavern +4/+7 this game. <i>(7 Gold left!)</i>"
   },
   "126565": {
     "img": "c2294c0c7c7577564ee6fdbd9118e7032404123d7db9ac5f7bafc092134e5acc",
@@ -4223,16 +4223,16 @@
     "text": "<b>Deathrattle and Avenge (3):</b> Get a Tavern Tempest."
   },
   "126574": {
-    "img": "1462d42a6e506db2414d7f0b87c1bb4a86f080b324360558a4c20834846fb303",
-    "text": "After you play a Murloc, give minions in your hand and board +2/+2."
+    "img": "e1b14f973bfaa444f362af1a04baf3b7813b9d9bc337e8eb4214f7f6944721ab",
+    "text": "After you play a Murloc, give minions in your hand and board +3/+2."
   },
   "126577": {
     "img": "43555b86032982bea3b0cb64175ccb95c0360865efc2d59fde793e214959421e",
     "text": "After you play a Naga, give all your Naga +6/+10."
   },
   "126578": {
-    "img": "ffdb621009176f9bcbc2a6dfb670a5e50ac932e1b63ebddd8c86aec876f3ba97",
-    "text": "After you play a card from Tier 4 or above, give your Pirates +3/+2."
+    "img": "2334ca230583cb15d206400d482ebae43ea8c64a50faf3e71a605d9dbd6c2708",
+    "text": "After you play a card from Tier 4 or above, give your Pirates +5/+4."
   },
   "126580": {
     "img": "8c6296e4f5d9450f271e4f6d12534cabccf07632ecadae7be7b0f71d55f74fe1",
@@ -4243,8 +4243,8 @@
     "text": "<b>Activate (0):</b> Get 5 <b>Blood Gems</b>. They also count as Tavern spells."
   },
   "126584": {
-    "img": "d1dbd20b85a7f1cb7155aca7b6266baab00392427b47f514dbf5b81fad48d5d5",
-    "text": "After you play an Undead, your Undead have an extra +3 Attack this game."
+    "img": "2e50a2baf75921a032edb9ec91ebc3a9c9304ad36ad9cc44c5e120aa72981b59",
+    "text": "After you play an Undead, your Undead have an extra +5 Attack this game."
   },
   "126641": {
     "img": "72fb94334d08e007d6cfc283eb6d6832a6243e6fcf7eb286b8dab48b68a747f5",
@@ -4263,8 +4263,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_692_G_triple.png"
   },
   "126754": {
-    "img": "34d73e23d2371533ac33dfbb15855f5ab86133538904abb4cab91167aa660ca5",
-    "text": "Whenever a friendly minion gains Attack, give it + Health."
+    "img": "06394a2cc67690aa8993c5bc1607b3a7adfd7b31154988117c8aa346fa87439d",
+    "text": "Whenever a friendly minion gains Attack, give it +0 Health."
   },
   "126756": {
     "img": "448f64c63520e6ef51b3e6044801ecbbe007b4fd5f2994f46d98dd9274b7ba44",
@@ -4323,8 +4323,8 @@
     "text": "<b>Discover</b> an Undead. It dies if you play it this turn."
   },
   "126959": {
-    "img": "02637d33ed4b6be563bd9ae609064661b2c811e6e70e448d3db6d36cf4efee9c",
-    "text": "<b>Activate (0):</b> Give the next minion you buy this turn +20/+20 and double its stats."
+    "img": "c02aa607bbeb75857250b1c5a69623c4b97d1411c280286b7c29a7e1a4e1aea5",
+    "text": "<b>Activate (0):</b> Give the next minion you buy this turn +30/+30 and double its stats."
   },
   "126960": {
     "name": "Stone Age Slab",
@@ -4343,12 +4343,12 @@
     "text": "<b>Windfury</b> <b>Rally:</b> This plays 2 permanent <b>Blood Gems</b> on all your other minions."
   },
   "127096": {
-    "img": "af2555b0d52937863a47dd5c9982e166c204a07d904cba480bd3ea2b01c0e361",
+    "img": "ce57eda97036e01880c7c81815db15bf02018e918c2eedb53218e9e09b2a2ee7",
     "text": "Whenever this takes damage, your <b>Blood Gems</b> give an extra +1 Attack this game. <i>(3 times per combat.)</i>"
   },
   "127097": {
-    "img": "129458acac73a7e519926b10cd1b5aabff5cc3852899dba2ea5be5772a8529ee",
-    "text": "Whenever every third friendly Timewarped Boar dies, get a random Golden Beast. <i>( left!)</i>"
+    "img": "80fdef13fad4188d506e2f12b88e3c3637ffd1aed65f04b6985902d52360652e",
+    "text": "Whenever every third friendly Timewarped Boar dies, get a random Golden Beast. <i>(0 left!)</i>"
   },
   "127107": {
     "img": "38508e6974fbc4a1e78c2cb5d890e140d640030c939f85cfb2e5f8526df357bf",
@@ -4359,8 +4359,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_319_G_triple.png"
   },
   "127109": {
-    "img": "8d31a9628cdde483eed0b8252c7eb1a0f6b1653532fd0b97831f43d3b39aaf70",
-    "text": "<b>Rally:</b> Give a friendly minion of each type +10/+10 permanently and improve this."
+    "img": "c8b760478e7e83d7637db01f73232d43fe8a9ff08a7a2dff3adf41fe006963fe",
+    "text": "<b>Rally:</b> Give a friendly minion of each type +8/+8 permanently and improve this."
   },
   "127110": {
     "name": "The Last One Standing",
@@ -4375,8 +4375,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_322_G_triple.png"
   },
   "127126": {
-    "img": "c2f93d386c360a115127b27467a99cf46cfd9eed138a1384dc509b638f43a7f8",
-    "text": "After you trigger a <b>Deathrattle</b>, gain +4/+3 permanently."
+    "img": "8b0973eafe123d38e00cc42a6afbabbbf1b56f8fa76d027d6a85e06cd968dff5",
+    "text": "After you trigger a <b>Deathrattle</b>, gain +5/+4 permanently."
   },
   "127128": {
     "img": "901cc1b0c0c07d593fb811fa9fbfc8fd9f1b53d73fa3fe65d01afb9336da16c5",
@@ -4391,8 +4391,8 @@
     "text": "<b>Taunt</b>, <b>Reborn</b> <b>Deathrattle:</b> Get a Tavern Coin."
   },
   "127167": {
-    "img": "85095effec681dd5826cbd61bd01cf6d3fba6852799a3be5c1d2f5d89a0eb440",
-    "text": "<b>Divine Shield</b> <b>Rally:</b> Double this minion's stats. <i>(2 times per combat.)</i>"
+    "img": "b14b41fd22cf3ac42a28d893756fc8ced7e688f26f785814e5de353636dfc653",
+    "text": "<b>Rally:</b> Double this minion's stats. <i>(2 times per combat.)</i>"
   },
   "127168": {
     "img": "28585909250d7b93cff688354794b99accd2aa7585a67e0bc6faa9f17c4c464e",
@@ -4403,8 +4403,8 @@
     "text": "At the end of your turn, gain +2/+2. <i>(Improved by each <b>Battlecry</b> you've triggered this game!)</i>"
   },
   "127181": {
-    "img": "88713211151ec23f50850b74745533d5760fec447d6258d0cf726637a6dc6230",
-    "text": "<b>Divine Shield</b> Whenever this kills a minion, give the left-most minion in your hand +4/+4."
+    "img": "0c15a14cb71ec33e7a6e9de73a9a941853bb147e57c8d369a91881ffdc925c6e",
+    "text": "<b>Divine Shield</b> Whenever this kills a minion, give the left-most minion in your hand +6/+6."
   },
   "127182": {
     "img": "6cf2b4034a8fe6b181c16639b37fc316217d2e37b8a546a84b3bb5afb728f38c",
@@ -4623,12 +4623,12 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_580_G_triple.png"
   },
   "127430": {
-    "img": "115a525bfefeec305f926d1f72ef8fe89f0ae30d0249ab3d41f9b885378e709b",
+    "img": "ae1450f5a84ce3a6d3605b7dfd11f125071b2dd1e1f4b6e614a6cd3c9dcdaa10",
     "text": "<b>Avenge (5):</b> Get a <b>Blood Gem</b>. Your <b>Blood Gems</b> give an extra +1/+1 this game."
   },
   "127431": {
-    "img": "716a2c62c0e528a05026c1337b20905e279e4243d6fce66ec6d128e228454fe4",
-    "text": "<b>Deathrattle:</b> Your <b>Blood Gems</b> give an extra + Health this game."
+    "img": "2cd4faa4935c26fdd8b9b08a9a107b1de5c055c515b08a3a9f652532eb1ed208",
+    "text": "<b>Deathrattle:</b> Your <b>Blood Gems</b> give an extra +0 Health this game."
   },
   "127432": {
     "name": "Timewarped Geomancer",
@@ -4651,7 +4651,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_314_G_triple.png"
   },
   "127443": {
-    "img": "a87c982030f3a6cb96077bce34646ffff9c7d4719b66a2acdb1d20cd57059160",
+    "img": "e2ab141d1b7a284036423a46921d82388136a426de6255cf076b08faa7d4b882",
     "text": "<b>Taunt.</b> <b>Deathrattle:</b> Trigger an adjacent minion's <b>Deathrattle</b> <i>(except Timewarped Warghoul)</i>."
   },
   "127445": {
@@ -4683,15 +4683,15 @@
     "text": "Give your minions + /+ . Give Golden ones another + /+ ."
   },
   "127508": {
-    "img": "3a59b6262010ef11eec9091f39787423da90e2a7343a51f8885fa7b02bb43e3f",
-    "text": "Whenever a card is added to your hand, give your Pirates +1/+1."
+    "img": "c60417fdc1486fea41af681ce4bda6c4dafdcead920ef753fb979d427198d59a",
+    "text": "Whenever a card is added to your hand, give your Pirates +2/+3."
   },
   "127509": {
     "name": "Timewarped Peggy",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_327_G_triple.png"
   },
   "127510": {
-    "img": "fe23d9296853767698d5f320d1702c77ee9d52f932dc52d183d04b6f10593934",
+    "img": "1f9f012c307628c55d24cdb4fd0563548d7caa801ee4f033660dd419e81e2827",
     "text": "When you sell this, get 1 random minion from Tier 7. <i>(Improves each turn!)</i>"
   },
   "127512": {
@@ -4707,8 +4707,8 @@
     "text": "<b>Divine Shield</b> <b>Avenge (3):</b> Get a random Mech."
   },
   "127539": {
-    "img": "ae0d6e8e0fb7878690fea76af1e755b4d00f824d82fd21d7cd08d4dac8959457",
-    "text": "After your hero takes damage, rewind it and give your Demons + Health."
+    "img": "fa97da8dc1db832dfed044e34f9d4b53f2cb7d3d35822e3c70556319689b5f06",
+    "text": "After your hero takes damage, rewind it and give your Demons +0 Health."
   },
   "127540": {
     "name": "Timewarped Rewinder",
@@ -4719,7 +4719,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_204_G_triple.png"
   },
   "127556": {
-    "img": "f422fabc0a853889ea65001ce32843f5148559a9c67c9f0bc103cbda665eb8fb",
+    "img": "741e5b1451ff45c51e7832d35fe23a545d9b8f15f6c2c9d8624281da563d67e4",
     "text": "At the start of each turn, <b>Discover</b> a Pirate to crew the ship. <b>Deathrattle:</b> Summon and get that Pirate."
   },
   "127557": {
@@ -4751,7 +4751,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_311_G_triple.png"
   },
   "127647": {
-    "img": "dde063b7899c4e744dbcd6e83e2b7839b90046024682cce6e3aa99e2d490d539",
+    "img": "4522204ba4a1af0217f7f0f75893b3bb36cd91e8bead65f8b5f125b0bb4da31d",
     "text": "<b>Divine Shield</b> At the end of your turn, get a Temperature Shift."
   },
   "127696": {
@@ -4774,8 +4774,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_PreMadeChamp_032_G_triple.png"
   },
   "127714": {
-    "img": "7dc34e0e74ed6c1c86c87fcb31069ad4ccbc0f32814c16cce276f04c7c27da50",
-    "text": "Whenever a friendly Beast dies, gain +2/+3 permanently."
+    "img": "eea8aab4db1ba0e05115edac36f5f03e97338abf22484516f85de157efc6022e",
+    "text": "Whenever a friendly Beast dies, gain +3/+4 permanently."
   },
   "127718": {
     "name": "Timewarped Hyena",
@@ -4830,8 +4830,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_590_G_triple.png"
   },
   "127739": {
-    "img": "924aee28539b40db7ea1e6fb559be0b3cc44eace01b958616188908d776c999c",
-    "text": "Whenever you play or <b>Magnetize</b> a Mech, give your Mechs +3/+3."
+    "img": "0379f4621f289cd6526c3ce705b222e342ff7c4237ee16ccef3d1b9baf187eaf",
+    "text": "Whenever you play or <b>Magnetize</b> a Mech, give your Mechs +6/+6."
   },
   "127741": {
     "name": "Timewarped Interpreter",
@@ -4902,11 +4902,11 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_598_G_triple.png"
   },
   "127780": {
-    "img": "117e73a6092d8cf989b7d3a9bc361488eaa7eebed7fbaf2bf8859c65b7e770c8",
-    "text": "The Tavern offers two extra Demons with +7/+7 whenever it is <b><b>Refreshed</b>.</b> <i>(Upgrades each turn!)</i>"
+    "img": "e4e0fb9f7331a1153a63df58a64f154eeb645316ac50e6cd3881a8ec30cad0c7",
+    "text": "The Tavern offers two extra Demons with +11/+11 whenever it is <b><b>Refreshed</b>.</b> <i>(Upgrades each turn!)</i>"
   },
   "127790": {
-    "img": "73985722fc551b3b58a3094cb8fe90ffe253bd6e1fbf9bcdcd2ab2e2f778ee50",
+    "img": "5594f08ba376350f523b0d623489eaf9791259760b285b7624198df7aa3ea895",
     "text": "At the start of your turn, get the <b>Buddy</b> of your Hero Power."
   },
   "127791": {
@@ -4966,8 +4966,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_313_G_triple.png"
   },
   "127868": {
-    "img": "6640278b282b232ca0d7006e1bec5228402e47cf74dd1875c5f72f1cae1f58df",
-    "text": "<b>Activate (0):</b> Discard a card for this to play 4 <b>Blood Gems</b> on all your minions."
+    "img": "971e6380e5378fcd7e3db5aebb8e9be505e51bf1eee5553753649caf095bdf3a",
+    "text": "<b>Activate (0):</b> Discard a card for this to play 3 <b>Blood Gems</b> on all your minions."
   },
   "127872": {
     "name": "Timewarped Summoner",
@@ -5002,8 +5002,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_604_G_triple.png"
   },
   "127962": {
-    "img": "7a905cc07c303c6638e0191178fa6bc09febac7ebbf447cdd99075f650f914d1",
-    "text": "<b>Avenge (4):</b> Get a random 1-Cost card from the Minor <b>Timewarp</b>."
+    "img": "34aeb31637e1c45c6beac76f9a9bd49dee969923c3f1c5d1ae2393b51f102f7e",
+    "text": "<b>Avenge (3):</b> Get a random 1-Cost card from the Minor <b>Timewarp</b>."
   },
   "127964": {
     "name": "Timewarped Traveler",
@@ -5038,15 +5038,15 @@
     "text": "<b>Discover</b> a minion from your warband <i>last game!</i> Set its stats to 20/20."
   },
   "128044": {
-    "img": "5d603db012818455d8ef3c79ea315e9be29cfda81ac86a294411ccb2c69acf60",
-    "text": "After you trigger a <b>Deathrattle</b>, give your minions +3/+2 permanently."
+    "img": "6ab54ec2ad5575a7e0f1412c6c319589b3b07388f5925666d4bdfc62d98aec9d",
+    "text": "After you trigger a <b>Deathrattle</b>, give your minions +4/+3 permanently."
   },
   "128048": {
     "name": "Timewarped Ghoul-acabra",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_609_G_triple.png"
   },
   "128111": {
-    "img": "18aeb2465aba018cae8f30e7b43b939d987b2f3e9ed4be23ec71f4ea2b08220d",
+    "img": "dfd0f22038293a160b15190a80eab8a426ad56f2628fc2768d4887723520772f",
     "text": "<b>Deathrattle:</b> Cast Goldrinn's Blessing twice."
   },
   "128113": {
@@ -5167,7 +5167,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG33_HERO_001p_ALT.png"
   },
   "129173": {
-    "img": "d2226cc763f91a5358c4c680f45f0bcb628e5bf9ee1e4dcdae801487995c26b0"
+    "img": "4e3fd171ee8de76d39676e1bc17c5ab5a917c55fbdd51bd373fd8d93ca3375ef"
   },
   "129427": {
     "img": "80cb8da56759a85c351c48e695f536929f597f08754a301595573dd2d362f44f",
@@ -5205,8 +5205,8 @@
     "text": "<b>Battlecry:</b> Add a <b>Fodder</b> to your next 3 <b>Refreshes</b>."
   },
   "130078": {
-    "img": "d112e923fa144d75c717c5a2972b1822cf7de0f7260b28c8dfcbb8aaa0e50cae",
-    "text": "<b>Battlecry:</b> Give minions in the Tavern from Tier 3 and below +3/+3 this game."
+    "img": "eddd027d446c59fb04823f30329a6f6645277bc6066eed27e003a84064f09a54",
+    "text": "<b>Battlecry:</b> Give minions in the Tavern from Tier 3 and below +5/+5 this game."
   },
   "130080": {
     "name": "Laboratory Assistant",
@@ -5225,7 +5225,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG35_150t_G_triple.png"
   },
   "130145": {
-    "img": "464ef37e43ea496cd4038e81e7982da815779112cf77e04a5cdfb0800e0dae14",
+    "img": "1125bf1923d02762801e28c20bf9c448af1212697f87c0199f18d0d94d274dbd",
     "text": "<b>Taunt</b> <b>Deathrattle:</b> Get a <b>Blood Gem</b> that also gives a Quilboar <b>Taunt</b>."
   },
   "130146": {
@@ -5233,8 +5233,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG35_432_G_triple.png"
   },
   "130149": {
-    "img": "7ea2970818ddbf29f546986fe90f3f5ebc5cc2b71797cc6af7a95fb56590e171",
-    "text": "<b>Windfury</b>. At the end of your turn, this plays a <b>Blood Gem</b> on your minions. Repeat for each <b>Bonus Keyword</b> this has."
+    "img": "2475bf654294e996d67dfcbc0eee540dab63921a434b6cd9595fe028c5eb7a73",
+    "text": "<b>Windfury</b>. At the end of your turn, this plays a <b>Blood Gem</b> on your other minions. Repeat for each <b>Bonus Keyword</b> this has."
   },
   "130150": {
     "name": "Earthsong Shaman",
@@ -5256,6 +5256,14 @@
     "name": "Timewarped Astrogill",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG34_Giant_801_G_triple.png"
   },
+  "130294": {
+    "img": "5d9c266f5f276ef8e1a3f10be9d61fd6bbd3b40b4d53bb8fdcae2840d05a35f0",
+    "text": "<b>Battlecry and Deathrattle:</b> Get an Arcane Absorption."
+  },
+  "130295": {
+    "name": "Leyline Surfacer",
+    "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG35_881_G_triple.png"
+  },
   "130298": {
     "img": "39048a513cfd1e4fd4084ba2a9a1cffd9de919f03307b2940c72de63bd265dd2",
     "text": "Your spells that target friendly minions cast twice."
@@ -5263,6 +5271,10 @@
   "130299": {
     "name": "Balinda Stonehearth",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG35_883_G_triple.png"
+  },
+  "130311": {
+    "img": "f3c7d08634d93d0c6f32c39e489e4c646191c79b413329ed014ee47cb4797783",
+    "text": "Give a friendly Elemental half the stats of the highest-Health minion in the Tavern."
   },
   "130312": {
     "img": "fb4cf21bbab628e88b5eedcf66b7354e3889dcd1ad2f6d8f38d3ff053e42dcfc",
@@ -5289,8 +5301,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG35_155_G_triple.png"
   },
   "130711": {
-    "img": "16430cfaff01665ca0f1779b63989ee0137b2f71d515cecf9a5788b59160aa89",
-    "text": "Whenever you summon a Beast, give it + Attack and improve this permanently."
+    "img": "1928f9d39c6a3cf9b48ff896b738e57fd0ea1d1ca02654c9968ac6d290d0b8c0",
+    "text": "Whenever you summon a Beast, give it +3 Attack and improve this permanently."
   },
   "130712": {
     "name": "Lurking Leviathan",
@@ -5301,8 +5313,8 @@
     "text": "Give your minions + /+ . Give all your Naga another + /+ ."
   },
   "130796": {
-    "img": "de5beb3593bbed1d560b27d52ffd23e08c41ba94cb7588c2ce3bfac692d09509",
-    "text": "<b>Magnetic</b> Your Tavern spells give an extra +1/+ ."
+    "img": "d4473254db0d4f87781f20cab49be1732a4f1172661377d4f68abe515f0a12e6",
+    "text": "<b>Magnetic</b> Your Tavern spells give an extra +1/+0."
   },
   "130797": {
     "name": "Enchanted Sentinel",
@@ -5349,8 +5361,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG35_MagicItem_812t.png"
   },
   "130865": {
-    "img": "6876237b74c981849412f9b18cfcae237fadd5b8000b6763f890457087a436e9",
-    "text": "Whenever you cast a spell, give your minions +1/+1 permanently. <i>(+2/+ while in combat!)</i>"
+    "img": "c48b5fcbadca514931d486680d83d37698cd78147f695e482223c4a27ab27536",
+    "text": "Whenever you cast a spell, give your minions +1/+1 permanently. <i>(+2/+0 while in combat!)</i>"
   },
   "130868": {
     "img": "e236ab4c5cfc189a67b16e2b9872094ff809d74088dd0f7d901ceed26077d199",
@@ -5417,8 +5429,8 @@
     "text": "<b>Start of Combat:</b> Your Beasts have +1/+1 this combat. After you summon a Beast, improve this permanently."
   },
   "130898": {
-    "img": "13f40119f76a66168343987eb2c8d0a84c195a056ad2ebd11c26afcd99fd5ebc",
-    "text": "Once you cast 14 spells, your Tavern spells give an extra +4/+ . <i>(14 left!)</i>"
+    "img": "d52b4a1267d5a31b36fcf4bfa8f74fa4930f976e5886cef782786995a9e0bc8c",
+    "text": "Once you cast 14 spells, your Tavern spells give an extra +4/+0. <i>(14 left!)</i>"
   },
   "130904": {
     "img": "14d373fe4e30df9c6001fc880194a1d2bf171e3902b5c61a90e0d4680905c8f1",
@@ -5629,8 +5641,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG36_106_G_triple.png"
   },
   "131716": {
-    "img": "3528510f9306eabaf4e953b36eb6eebc5ebb18cac3f296dad0d7c7f380e2d2f4",
-    "text": "Whenever a card is added to your hand, give your <b>Deity</b> +4/+5."
+    "img": "83a689b60d5dd8b2ce4d5ea20cf43010c64e3f4449f6e578100c90a4bea64f4e",
+    "text": "Whenever a card is added to your hand, give your <b>Deity</b> +5/+5."
   },
   "131717": {
     "name": "The Shadow of Doubt",
@@ -5745,16 +5757,16 @@
     "text": "Get an extra copy of this."
   },
   "132553": {
-    "img": "ca5eb84106253488734393c7769c13fce9ecf571f695b4bf254eca554d13e0c4",
-    "text": "Has +3/+3 for each <b>Battlecry</b> you've triggered this game. ( )"
+    "img": "f8cddff0d193ea1ed9bb85c2cd1bdb887703216ed52eff06eeddccfe64bd739b",
+    "text": "Has +3/+3 for each <b>Battlecry</b> you've triggered this game. (0)"
   },
   "132554": {
-    "img": "3f1f3cfad4acffeb3a6d99b031375cee5327584052123223cba586abe983a3fe",
-    "text": "Has +2/+2 for each <b>Deathrattle</b> you've triggered this game. ( )"
+    "img": "90af895ca0000622d6b44dbea6d3c5fe22993a19fd069a93bbcd5f5c51b0edc7",
+    "text": "Has +2/+2 for each <b>Deathrattle</b> you've triggered this game. (0)"
   },
   "132555": {
-    "img": "553f95eb7517d57cdcca1ec699faf3491ebe84636a27d5144d00e3503bd0e39b",
-    "text": "Has +3/+3 for each Tavern spell you've cast this game. ( )"
+    "img": "8409941991f45a1adbb2714f38827ceef8b1ae93c2522d52a574cf05038cad66",
+    "text": "Has +3/+3 for each Tavern spell you've cast this game. (0)"
   },
   "132578": {
     "img": "7011fedf370d664127392112d78016a9dcf43a80aa25353d4c0fe75bc5901782",
@@ -5781,8 +5793,8 @@
     "text": "Permanently keeps <b><b>Bonus Keyword</b>s</b> and double stats gained in combat."
   },
   "132733": {
-    "img": "f4e3c6dd75a7e7c2d7cfae37a6adf4a97b1e2d8bfdd26ac9e19537cac8d7ce1f",
-    "text": "At the end of your turn, gain + /+ ."
+    "img": "2bb517bae0d3fc32ffb06052e26757ea1faf21dbc2d74e5bf36a06912b98b43b",
+    "text": "At the end of your turn, gain +0/+0."
   },
   "132734": {
     "img": "da8b2aa7b6a86df26e3d2477766c01ecf4b0ad9c5aa43b3c7fca31b5252d7584",
@@ -5853,8 +5865,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG36_731_G_triple.png"
   },
   "132901": {
-    "img": "446485d02386b8d304d590c62700bfadd34efa2e99756d4f66d2c7ec726e7e38",
-    "text": "Whenever you cast a spell on this, give minions in the Tavern +1/+1 this game."
+    "img": "a8c92f35fad1bc03bc995cc2a9eb540cbcb208139010fc05dea0a733079eef8c",
+    "text": "Whenever you cast a spell on this, give minions in the Tavern +1/+2 this game."
   },
   "132902": {
     "name": "Devilish Distractor",
@@ -5889,8 +5901,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG36_245_G_triple.png"
   },
   "132987": {
-    "img": "d17ef3429392cd2f70b674411333debde980ddb690fbe2af980d71479f5edc5e",
-    "text": "<b>Mission:</b> Once this deals 35 damage, get a Golden Touch. <i>(35 left!)</i>"
+    "img": "4ad69fc0d49150b66f698de0ad2a365cc84a6c7e5eb4ae367d5a259b715a4723",
+    "text": "<b>Mission:</b> Once this deals 30 damage, get a Golden Touch. <i>(30 left!)</i>"
   },
   "132988": {
     "name": "Treasure Parrot",
@@ -5909,7 +5921,7 @@
     "text": "Whenever you cast a Tavern spell, give minions in the Tavern +1/+1 this game."
   },
   "133061": {
-    "img": "5fa61ab9eaad42c2017b6b791f38cd845bb1fd98c4887633f63b79043237b397",
+    "img": "92f81fef2ec236bfa3db3dd77c7df09b1dbef5f574d079631a5a798fafa161e0",
     "text": "Whenever a friendly Demon consumes a minion, it also gains its <b><b>Bonus Keyword</b>s</b> and +5/+5."
   },
   "133062": {
@@ -5949,7 +5961,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG36_113_G_triple.png"
   },
   "133104": {
-    "img": "ab1679fc78d0063feb5c8d6fc528d09b6aeb7cf7b783893b8d52096b58a4e4f5",
+    "img": "ef791b623b93b5797a4fec5d3da5e9bb66128f2452264302dd397374d279cdf9",
     "text": "<b>Deathrattle:</b> Summon a 1/1 Tentacle. Give your minions +1 Attack."
   },
   "133105": {
@@ -6100,6 +6112,14 @@
     "name": "Decoy Conjurer",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG36_354_G_triple.png"
   },
+  "133455": {
+    "img": "ff18c44bf578ee459379313101d3e0978e83818f9878a50333cd143469c905f6",
+    "text": "When you sell this, give your minions +2/+2. Improve your future Ballers."
+  },
+  "133456": {
+    "name": "Air Baller",
+    "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG36_181_G_triple.png"
+  },
   "133457": {
     "img": "ed270443cca59134cc6e9235319749202b09469c0026dc9a37617e0781ef7806",
     "text": "Whenever you play a card, gain +4/+4."
@@ -6114,15 +6134,15 @@
   },
   "133476": {
     "img": "501daac3f691f095ba3df47dade9f0e9f293a741b59a6854fb68b37e866b2804",
-    "text": "Has +2/+2 for each <b>Battlecry</b> you've triggered this game. ( )"
+    "text": "Has +2/+2 for each <b>Battlecry</b> you've triggered this game. (0)"
   },
   "133478": {
     "img": "4134393ee4facc0b55a8357a84c053f7be31280c0f02dac782f5fee9816597f0",
-    "text": "Has +1/+1 for each <b>Deathrattle</b> you've triggered this game. ( )"
+    "text": "Has +1/+1 for each <b>Deathrattle</b> you've triggered this game. (0)"
   },
   "133480": {
-    "img": "43d448d659d20d96c9c568413a65bec2dbded65a8f50dede7add5a70a514752b",
-    "text": "Has +2/+2 for each Tavern spell you've cast this game. ( )"
+    "img": "43f1976dd5255807bbda8b84e452778347b7e648721d662d9449caff46555adc",
+    "text": "Has +2/+2 for each Tavern spell you've cast this game. (0)"
   },
   "133482": {
     "img": "255f8bddf3cd001aaf6220adbf3d8cd0f6c21a8ac161473418872a6a91e01b25",
@@ -6221,8 +6241,8 @@
     "text": "After 11 friendly minions attack, replace this with a random Greater Dragon <b>Trinket</b>. <i>(11 left!)</i>"
   },
   "134436": {
-    "img": "96d61f34fc9e3d3610cc7f126e183041a2090750f4e53991607344314b6dcfe5",
-    "text": "After you spend Gold, replace this with a random Greater Pirate <b>Trinket</b>. <i>(40 Gold left!)</i>"
+    "img": "8c14d33de49c04fc10a782618bc9e81110051e81be9e79f314d1da6faa83de0a",
+    "text": "After you spend 0 Gold, replace this with a random Greater Pirate <b>Trinket</b>. <i>(40 Gold left!)</i>"
   },
   "134437": {
     "img": "4408cd660938ff3076da523cf8861390157d38b1f2352f6e3225c480448a40fe",
@@ -6241,7 +6261,7 @@
     "text": "Choose a Greater <b>Trinket</b> that costs (4) or less to buy. Transform this and your Hero Power into a copy of it."
   },
   "134502": {
-    "img": "ad9bfa0d86d7f20d3eda23c09849fd38f37b94ee6038147e7f0a9bb4582caf48"
+    "img": "0f6b3bcee5ea08356f16f29ddf577941020a8f67e9b81f3f058a65fafd1511b8"
   },
   "134503": {
     "name": "Incubate",
@@ -6255,7 +6275,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG36_HERO_002p.png"
   },
   "134513": {
-    "img": "7b339a5cfabb175d3d2617c6cdfdbcdfe54b7c678bc01942b1f678de83d77e86",
+    "img": "4465ba61d1450397aabc3f595dada20e22fc744c6ddaa8f65abfa6b8a59a64d6",
     "text": "<b>Mission:</b> Buy 5 cards to <b>Discover</b> a Tier 4 minion. <i>(5 left!)</i>"
   },
   "134514": {
@@ -6263,7 +6283,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_001_G_triple.png"
   },
   "134521": {
-    "img": "7f7efc856a3a615bb77202e05ec90087864dc09d19ad9239ab2fa8ea0afa081a",
+    "img": "6d6a7ac865cce9da5d312990adcee51b4b55b04c9d127e49f8feb64011a78fc7",
     "text": "<b>Resilient</b>"
   },
   "134522": {
@@ -6287,7 +6307,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_007_G_triple.png"
   },
   "134527": {
-    "img": "33743c7b70a53360c8db68df3b23b6aeec04f5cf5b202c81e66264503007d641",
+    "img": "1970117cce7dab9d7b2b38d83282f6111c496ac75a2da9a5ad222c23d4682162",
     "text": "<b><b>Taunt</b>,</b> <b>Resilient</b> <b>Mission:</b> Once this is attacked 5 times, get a random Golden Demon. <i>(5 left!)</i>"
   },
   "134528": {
@@ -6323,8 +6343,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_013_G_triple.png"
   },
   "134539": {
-    "img": "bd4d7e4a3c2997c47a8a24ba2246f98ef31968804f4b3654a4a1963549c10da9",
-    "text": "<b>Deathrattle:</b> Give your Elementals +2/+2. <i>(Improved by each Elemental you played this game!)</i>"
+    "img": "64795be79ed7f2c9e7248b8748aad09c8d1689d6a473cb1bd6fc728ba930f16e",
+    "text": "<b>Deathrattle:</b> Give your Elementals +3/+2. <i>(Improved by each Elemental you played this game!)</i>"
   },
   "134540": {
     "name": "Land Upheaver",
@@ -6347,7 +6367,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_016_G_triple.png"
   },
   "134547": {
-    "img": "6cccee09eec5dd0af349a8618eec3b513346181f749aa4f6996caa3440cd7e49",
+    "img": "e38347900df7bdbfc40800d26d89a8eaa51bf5f4dc7e9377421f59067565186b",
     "text": "Once you have space each combat, summon an Ancestral Automaton. Give it this minion's <b><b>Bonus Keyword</b>s</b>."
   },
   "134548": {
@@ -6387,32 +6407,32 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_031_G_triple.png"
   },
   "134577": {
-    "img": "ebd1e77d2eabaf04e689b34ca3f8abd6a664951c0815321518ae7a1830186867",
-    "text": "Whenever you buy a card that costs (2) or less, give your Pirates +4/+4."
+    "img": "e4bb1777a173d1ac98c56dcfdd1ce724d23c53f471e7b36640dadd5f70a644f3",
+    "text": "Whenever you buy a card that costs (2) or less, give your Pirates +5/+5."
   },
   "134578": {
     "name": "Freedom Fighter",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_033_G_triple.png"
   },
   "134579": {
-    "img": "9dd61fbb5333b7e2cd12808d1687d7189683ce3aa70320cdd95705d75bf8de9e",
-    "text": "Whenever a friendly minion gains a <b>Bonus Keyword</b>, this plays 2 <b>Blood Gems</b> on all your minions."
+    "img": "0498b498704c3137c3515c5e35e00687b8e37a7febdb3393ba2ff34661141e60",
+    "text": "Whenever a friendly minion gains a <b>Bonus Keyword</b>, this plays 2 <b>Blood Gems</b> on your other minions."
   },
   "134580": {
     "name": "Voidtouched Geopriestess",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_034_G_triple.png"
   },
   "134581": {
-    "img": "5db9d4a3a67d01d43efc7a98fe04dcbfa367f425f61f2643eb4c4e8bffbe75bc",
-    "text": "<b>Battlecry:</b> This plays 2 <b>Blood Gems</b> on a friendly Quilboar. <i>(Improved by each different <b>Bonus Keyword</b> in your warband!)</i>"
+    "img": "f41cf7b1547140f8b2fab9964f5b19c26dec02c1f4cce5ddde37753d12ff780e",
+    "text": "<b>Activate (1):</b> This plays 2 <b>Blood Gems</b> on another minion. <i>(Improved by each different <b>Bonus Keyword</b> in your warband!)</i>"
   },
   "134582": {
     "name": "Dauntless Adventurer",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_035_G_triple.png"
   },
   "134585": {
-    "img": "cfd1ae10ce331de1835936fa816979cda04221006066e3d83cc723d09269bbda",
-    "text": "<b>Mission:</b> Once 8 spells are cast on this, your <b>Blood Gems</b> give an extra +2/+3 this game. <i>(8 left!)</i>"
+    "img": "ac5b00ac3c089b95cb8846039cf0bda2f71af24feba82c23a3fd82cc7d22129d",
+    "text": "<b>Mission:</b> Once 8 spells are cast on this, your <b>Blood Gems</b> give an extra +2/+2 this game. <i>(8 left!)</i>"
   },
   "134586": {
     "name": "Tenacious Thorn-witch",
@@ -6420,15 +6440,15 @@
   },
   "134587": {
     "img": "52547e092b03750a9f4889ba0af405fcb971c929e5fbc750ae1a07a5769052ee",
-    "text": "After you spend Gold, gain a random <b>Bonus Keyword</b> until next turn. <i>(5 left!)</i>"
+    "text": "After you spend 0 Gold, gain a random <b>Bonus Keyword</b> until next turn. <i>(5 left!)</i>"
   },
   "134588": {
     "name": "Brutal Bristlethorn",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_038_G_triple.png"
   },
   "134589": {
-    "img": "861cfd7a66d1412a919862e7ecdc79c546d2570890d7466b2c0cb2fd8c2d0f1b",
-    "text": "Whenever you would summon an excess minion, give your highest-Health minion +10/+10."
+    "img": "c7d68b6ea3be3f9db0ccf0288f0c6447f5584b3f5a77ae916a93d0eff1168da3",
+    "text": "Whenever you would summon an excess minion, give your highest-Health minion +12/+12."
   },
   "134590": {
     "name": "Saronite Colossus",
@@ -6443,8 +6463,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_041_G_triple.png"
   },
   "134595": {
-    "img": "b63ea7a1f3f4539be87c27d3b6ad29b94bcee77a039a257f4c52836d91641da8",
-    "text": "<b>Mission:</b> Once 18 friendly minions die, your Undead have +10 Attack this game, wherever they are. <i>(18 left!)</i>"
+    "img": "a31cd41dfb0e0b5da576787be412ceb237deb1c531a583e3ae07edcaa18ea8f4",
+    "text": "<b>Mission:</b> Once 15 friendly minions die, your Undead have +10 Attack this game, wherever they are. <i>(15 left!)</i>"
   },
   "134596": {
     "name": "Crypt Crawler",
@@ -6507,8 +6527,8 @@
     "text": "After you buy a minion, gain 1 Gold. <i>(Then swap to Tavern spell!)</i>"
   },
   "134693": {
-    "img": "167a97446bcffc5aa77f92de8faf403e2168213724de41ed3267186a3f375545",
-    "text": "After you discard a card, <b>Pass</b> a plain copy of it. <i>(Once per turn.)</i>"
+    "img": "32382ddf156b8c5b6e5b0c9d9c56f447ce20089346da2f08cb7ba022a800fe4d",
+    "text": "After you discard a non- <b><b>Timewarp</b>ed</b> card, <b>Pass</b> a plain copy of it. <i>(Once per turn.)</i>"
   },
   "134694": {
     "name": "Voidpriest Cloner",
@@ -6543,7 +6563,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG36_MagicItem_417t.png"
   },
   "135007": {
-    "img": "99fa167ae3830030c0cb562b26a80a147f4e1ef57a2f3ee8c70a6024a4388ec0",
+    "img": "b958103c70330dc3b23a64d645f782dcae4e8ddf0200f8b2aac915b18320c78c",
     "text": "<b>Mission:</b> <b>Magnetize</b> 3 Mechs to this to double this minion's stats. <i>(3 left!)</i>"
   },
   "135008": {
@@ -6551,8 +6571,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_170_G_triple.png"
   },
   "135013": {
-    "img": "053b10d9c351077adf5849a39754948fc1cc625948148bebcf9e3e13b436fdb5",
-    "text": "After you cast a spell on this, cast Sanctify."
+    "img": "cbd1450c2e6674974fa4ed3ffef7722d3fd0b1d37d52a86beeccb52fc6687505",
+    "text": "<b>Divine Shield</b> After you cast a spell on this, cast Sanctify."
   },
   "135014": {
     "name": "Surging Sanctifier",
@@ -6567,16 +6587,16 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_176_G_triple.png"
   },
   "135023": {
-    "img": "13bb3e5d18f4af0982b30bda5f9d851199fa1cf621aa848dd58e6452d6fdf5de",
-    "text": "After a friendly minion loses <b>Divine Shield</b>, your Tavern spells give an extra +1 Attack this game."
+    "img": "a00ecf24dc31929066cf833456d76a5c5daed15ba9335b939f17feaf2e01cda9",
+    "text": "After a friendly minion loses <b>Divine Shield</b>, your Tavern spells give an extra +2 Attack this game."
   },
   "135024": {
     "name": "Light Generator",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_178_G_triple.png"
   },
   "135215": {
-    "img": "58c976af13058ba7049bc6e7858a89cb0c22cd9e1991d1aecfd98cf499f95501",
-    "text": "At the end of your turn, give your Elementals +3/+3. Repeat for each different <b>Bonus Keyword</b> in your warband."
+    "img": "1e4b55be2ac7ada93df0928fbee895de5f8f678c528023e70132f4ec599d90f8",
+    "text": "At the end of your turn, give your Elementals +4/+3. Repeat for each different <b>Bonus Keyword</b> in your warband."
   },
   "135216": {
     "name": "Wave Watcher",
@@ -6611,20 +6631,20 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_871_G_triple.png"
   },
   "135242": {
-    "img": "e64faf75cc8bc7bbde04fe1dff524ce40728804d920e7226e82bb26aa4194089",
-    "text": "<b>Activate (2):</b> Destroy another friendly Undead to gain Gold."
+    "img": "97de64b5ab23c432f4755c43a7904b798ff8109af58b4eb01fd25a724f893640",
+    "text": "<b>Activate (0):</b> Destroy another friendly Undead to gain 2 Gold."
   },
   "135243": {
     "name": "Graveyard Skulker",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_870_G_triple.png"
   },
   "135260": {
-    "img": "eb64716d2423cbd5a41bdd54cd2d65225c0df99afedf31258c9b776709148b18",
-    "text": "Give an Undead \"<b>Deathrattle:</b> Summon two 1/1 Skeletons.\""
+    "img": "c850e20bdb7c2ec5a22bb67f818d12b6a19e21f64b93b84670f2b9aa0d9dc030",
+    "text": "Give an Undead \"<b>Deathrattle:</b> Summon one 1/1 Skeleton.\""
   },
   "135473": {
-    "img": "ac6595369668d38d73979b4712341b922cbdb9aa7d7bc82e7c5f87402980be3c",
-    "text": "<b>Mission:</b> Once this takes 20 damage, get a Big Brann Play. <i>(20 left!)</i>"
+    "img": "2e1dc71ed556ac4fc8cce307bef0bfa47ee04b8a286ea4579064b883fde30600",
+    "text": "<b>Mission:</b> Once this deals 15 damage, get a Big Brann Play. <i>(15 left!)</i>"
   },
   "135474": {
     "name": "Greymist Infiltrator",
@@ -6687,7 +6707,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_886_G_triple.png"
   },
   "135874": {
-    "img": "3b609dc7158fb4ff048e70488d4e7ea213bc2bbda68b0ff8d5ac22c32fa1823d",
+    "img": "3e78f0dffd7e834279761fdeb6ffa5463f01b2d842eb5503f34d05b945a80db0",
     "text": "Whenever a friendly minion gains a <b>Bonus Keyword</b>, gain +3/+4."
   },
   "135875": {
@@ -6695,7 +6715,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_887_G_triple.png"
   },
   "135876": {
-    "img": "97f76dde90cd7337fb091f72c521811229d127a38ae704436267a241579bc549",
+    "img": "7353bdab27869cd755f174fa83484c7a8196c9f847f2d182a0eaae673930a60a",
     "text": "Whenever a friendly minion gains a <b>Bonus Keyword</b>, give your minions +6/+6."
   },
   "135877": {
@@ -6703,7 +6723,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_888_G_triple.png"
   },
   "135896": {
-    "img": "5e5af1ffff76ec6fc2b07487fea2c47aac12d6d10222d099895edaa4d9a342e1",
+    "img": "538cda29fa0e3931bf27d9e963c930490920b24291abeeafcac4eb92afcb7bc9",
     "text": "<b>Battlecry and Deathrattle:</b> Get a Command the Elements."
   },
   "135897": {
@@ -6711,7 +6731,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_830_G_triple.png"
   },
   "135898": {
-    "img": "a5da57da25b4fe77281b3fc15ae907b08b448886ce0499f983d732b9a839f33f",
+    "img": "2cb311853dff7ababcbef9b4134387bb91e2d0ebdeb45290c03ce6736a72bfea",
     "text": "<b>Activate (1):</b> Double the stats of minions in the Tavern."
   },
   "135899": {
@@ -6727,8 +6747,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_801_G_triple.png"
   },
   "135904": {
-    "img": "80065336a8ad1616f2b4476b76cf415c2e58c7e01b4c8706adddba84fdba615f",
-    "text": "Whenever you spend Gold, this plays a <b>Blood Gem</b> on all your Quilboar. <i>(5 Gold left!)</i>"
+    "img": "39b5e99de56e5097861df0ebcf04d9c47c7b8c855f353debbd19360e9ea3892f",
+    "text": "Whenever you spend 0 Gold, this plays a <b>Blood Gem</b> on all your Quilboar. <i>(5 Gold left!)</i>"
   },
   "135905": {
     "name": "Timewarped Flat Tusk",
@@ -6743,8 +6763,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_820_G_triple.png"
   },
   "135908": {
-    "img": "3604c2f6a2175a7a98dc7cc662a6f0ab53a0c2351abfc771a9c6451aeb47ce34",
-    "text": "<b>Activate (2):</b> Double the stats of your two lowest-Attack minions."
+    "img": "a22f952fb836e339d9815caee62fd755e2a08756b048897c1e5f3b151ea5eed2",
+    "text": "<b>Activate (3):</b> Double the stats of your two lowest-Attack minions."
   },
   "135909": {
     "name": "Timewarped Clan Trainer",
@@ -6759,7 +6779,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_892_G_triple.png"
   },
   "135912": {
-    "img": "598f77067166b0e096acc9fe0fb29d4596c31aafcd9ed6e55ce2a2a9229f7296",
+    "img": "4ed7bcd44a0f8ca901edc114d48f66b5cf5d47113057e5a049f9df81a7d026ba",
     "text": "<b>Rally:</b> Your Tavern spells give an extra +1/+1 this game."
   },
   "135913": {
@@ -6767,8 +6787,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_806_G_triple.png"
   },
   "135914": {
-    "img": "6e988607103bebaa0cbab6d0fceb07dbbe385c9ec711541e561910d22b62f65e",
-    "text": "Whenever a friendly <b>Deathrattle</b> minion dies, your Undead have +2 Attack this game <i>(wherever they are)</i>."
+    "img": "318aa1b8f3b4e66e0a06d0e2f82b58bf3e570d7250bbe26acf2c8b0471def5de",
+    "text": "Whenever a friendly <b>Deathrattle</b> minion dies, your Undead have +3 Attack this game <i>(wherever they are)</i>."
   },
   "135915": {
     "name": "Shackled Shade",
@@ -6803,7 +6823,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_835_G_triple.png"
   },
   "135962": {
-    "img": "823b78e455825999bf9fcae8e4041d106b5ff176fd8ef8a37d0a9f869b8dfe20",
+    "img": "fd8b65a95f61bd83643dd31c0f521ef72d682d998dcc7b5f9c912ab4c646e660",
     "text": "<b>Activate (0):</b> Sell a friendly minion to gain its <b>Bonus Keywords</b> and stats."
   },
   "135963": {
@@ -6819,7 +6839,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_815_G_triple.png"
   },
   "135966": {
-    "img": "f5cb258f793ea7e4d176091414470f7dbcddb8f00f29399c8e5f5dc121a9ee87",
+    "img": "0bf06205406607723fade0e96aa4d8ca7574a5bd1291369a5afd20077e2b3074",
     "text": "<b>Battlecry and Deathrattle:</b> Get a <b>Blood Gem</b> that gives a Quilboar <b>Taunt</b>, <b>Divine Shield</b>, or <b>Reborn</b>."
   },
   "135967": {
@@ -6931,16 +6951,16 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_822_G_triple.png"
   },
   "136024": {
-    "img": "418cec05c2cfea1e366755b194271fd45fae26b55e998f843ee803e66c7a858f",
-    "text": "Whenever a friendly <b>Deathrattle</b> minion dies, your Tavern spells give an extra +1 Attack this game."
+    "img": "79748b89c9736aa4b0031489ffaa8c333ab8626dd75652b5c95d553317c3e91b",
+    "text": "Whenever a friendly <b>Deathrattle</b> minion dies, your Tavern spells give an extra +2 Attack this game."
   },
   "136025": {
     "name": "Timewarped Sabercat",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_823_G_triple.png"
   },
   "136053": {
-    "img": "a4a98519196ee976996ec4532f4e14f8b1efce8959ad12ac13b5b1990fb79462",
-    "text": "<b>Activate (2):</b> Give another minion random <b><b>Bonus Keyword</b>s</b> until next turn."
+    "img": "c9a80defdfe6a58e10cb5c393eaffb6f3a360b037025b6c784626f6b1a309cf0",
+    "text": "<b>Activate (0):</b> Give another minion 2 random <b><b>Bonus Keyword</b>s</b> until next turn."
   },
   "136054": {
     "name": "Temple Keeper",
@@ -6971,8 +6991,8 @@
     "text": "Gain 2 Gold. <i>(Improves each turn!)</i>"
   },
   "136064": {
-    "img": "e1c6afce9c81f231879b824ea86ecfdbf800c546d083811cfa53b9e5b674b2d5",
-    "text": "<b><b>Activate (4):</b> Discover</b> a 2-Cost minion from the Minor <b>Timewarp</b>."
+    "img": "6791f5439c86e8267eff97adb8bf9a8507d52e5f78acc841600b815150b9651f",
+    "text": "<b><b>Activate (2):</b> Discover</b> a 2-Cost minion from the Minor <b>Timewarp</b>."
   },
   "136065": {
     "name": "Timewarped Morchie",
@@ -7018,16 +7038,16 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_322_G_triple.png"
   },
   "136110": {
-    "img": "81efd36d92560917f8f5b26391561243f753474b88e2674dab8fc309f92de3cc",
-    "text": "<b>Avenge (4):</b> Your Tavern spells give an extra +1/+2 this game."
+    "img": "635d50922d9e4aedbe055b0057a456a1011c8c289ecbb53077d85381251f8140",
+    "text": "<b>Avenge (3):</b> Your Tavern spells give an extra +2/+1 this game."
   },
   "136111": {
     "name": "Ribbiting Magician",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_323_G_triple.png"
   },
   "136112": {
-    "img": "90705dffce4c24774d66dec80d27641b7ff71351985de8ecc218d2c5ac1a5026",
-    "text": "<b>Mission:</b> Once this deals 60 damage, get a random Tier 7 minion. <i>(60 left!)</i>"
+    "img": "5f09b27916da6fe7fd1c5887b532eba1219ae25b124d88b07ed0866ed3430c31",
+    "text": "<b>Mission:</b> Once this deals 40 damage, get a random Tier 7 minion. <i>(40 left!)</i>"
   },
   "136113": {
     "name": "Loti, Devilsaur Form",
@@ -7058,15 +7078,15 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_327_G_triple.png"
   },
   "136129": {
-    "img": "ad7f711feed276a29d31a8b65db86535bcf27a3ea74dcb389a90f9bba4b2f9a4",
-    "text": "Whenever you cast a spell on this, give your Beasts +2/+2 this game <i>(wherever they are).</i>"
+    "img": "cba09c415522d3dd7e91bd8ff529c3758da2db7e3d162ed2ec6fdabff2fa3759",
+    "text": "Whenever you cast a spell on this, give your Beasts +3/+3 this game <i>(wherever they are).</i>"
   },
   "136130": {
     "name": "Elder Moonbeast",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_328_G_triple.png"
   },
   "136133": {
-    "img": "f0c90863b80762502926b0d3b8618c8d18e00edf5c4f0ef003ddd1345a4ab992",
+    "img": "9c784cad2809ab84a7085ee996662cf291e634fe7a46e3868f71c08243e229ae",
     "text": "After you play a <b>Blood Gem</b> on a minion, give it <b>Resilient</b> until next turn. <i>(3 times per turn.)</i>"
   },
   "136134": {
@@ -7090,7 +7110,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_894_G_triple.png"
   },
   "136139": {
-    "img": "17a8bb6e45bd236f99e52f9917ce51a2fcac88526a6c55be65c278fbe1f70e9f",
+    "img": "9bc3e30ced2bc0f41b357d424cfb7a30992e06b30b04366d444805ceefb83fef",
     "text": "<b><b>Divine Shield</b>,</b> <b><b>Taunt</b>,</b> <b>Windfury</b>, <b>Venomous</b> <b>Deathrattle:</b> Summon two 1/1 Plants."
   },
   "136140": {
@@ -7162,8 +7182,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_300_G_triple.png"
   },
   "136230": {
-    "img": "5cc669f3357d7c921018390134205e97b5092997aa7a510646726f0de6366906",
-    "text": "<b>Activate (3):</b> Get Tavern Dish Bananas."
+    "img": "5df943b36747a57f8af285d61d80334c69294b919fdaf91057cfa5384345bcf7",
+    "text": "<b>Activate (0):</b> Get 3 Tavern Dish Bananas."
   },
   "136231": {
     "name": "Timewarped Fruit Vendor",
@@ -7178,15 +7198,15 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_302_G_triple.png"
   },
   "136236": {
-    "img": "f56e60741cf2ba0874e7afd2adf4a0625076b883ee170e2d2bf9eee89fb7ed94"
+    "img": "b34946dd11a9cdb21cf1fdd28535f1b1d1da621b3589353639694b44cd1e338f"
   },
   "136237": {
     "name": "Dawn of the Infinite",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_HERO_301p.png"
   },
   "136238": {
-    "img": "1755eff369e93fbfc436bf8c817018584bb45167a78f6ce9b2f70e15b6f398ee",
-    "text": "Whenever another friendly Beast attacks, cast Goldrinn's Blessing."
+    "img": "31f5c819fbe01e8474592bf01d7b4ca781049c8594090ecd57da886cf384ac6a",
+    "text": "<b>Avenge (3):</b> Cast Goldrinn's Blessing."
   },
   "136239": {
     "name": "Timewarped Cage Gnawer",
@@ -7201,15 +7221,15 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_238_G_triple.png"
   },
   "136262": {
-    "img": "b613ef8d65ad7944a2ee608d35faa8d1bb73c1decfc57b014696fb3de8849071",
-    "text": "<b>Mission:</b> End your turn with this at 7 Attack or higher to increase your maximum Gold by 1."
+    "img": "c83eee785a853d7bd254d7f3c75b5b744e3c45cbeed3a9b094f3d4df51e16d15",
+    "text": "<b>Mission:</b> End your turn with this at 6 Attack or higher to increase your maximum Gold by 1."
   },
   "136263": {
     "name": "Ambitious Cannoneer",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_314_G_triple.png"
   },
   "136264": {
-    "img": "baca9cdcfb6dfe6c15ee37c6bdab1235821bef513366f53e0e019b2bbaaa6c5a",
+    "img": "745f91b0b16266a6d420acb812f9c5e36adbc90fed0a4fc4aec67b911893e76e",
     "text": "<b>Reborn</b> <b>Activate (0):</b> Discard a card to give your left-most Aberration <b>Reborn</b>."
   },
   "136265": {
@@ -7217,15 +7237,15 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_520_G_triple.png"
   },
   "136266": {
-    "img": "6dc069448b337c429f3c76b9adc4c33679c3f168ec95fe3c9f148a1613a8f72e",
-    "text": "Whenever this gains stats, also give the stats to your <b>Deity</b>."
+    "img": "6b9bcf4994dd3e5a8b6e07d6d472a9613c683491b5e0e24f84722b0dea5c3e99",
+    "text": "Whenever this gains stats outside combat, also give the stats to your <b>Deity</b>."
   },
   "136267": {
     "name": "Timewarped Soldier",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_521_G_triple.png"
   },
   "136268": {
-    "img": "dbf93bbab054289ec64ea52bfc0b779642c793c6986c45c5cfc357b59c7dc763",
+    "img": "8227d633f29ba3ad9ea51530894ffaa1f9b553fd9ed5ee660696f936dabf7444",
     "text": "<b>Activate (1):</b> Get 3 random Tavern spells. After you cast one, discard the others."
   },
   "136269": {
@@ -7233,15 +7253,15 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_522_G_triple.png"
   },
   "136270": {
-    "img": "f21ad8f3e368ed77915f1d41390ddb065982197891a092eb03500e7aa15a783b",
-    "text": "Has +4/+4 for each card you've discarded this game <i>(wherever this is)</i>."
+    "img": "b1c6179c73b955c3193867f9e11bfde4b152a8cf65e933a16705caa1af40ca1a",
+    "text": "Has +3/+3 for each card you've discarded this game <i>(wherever this is)</i>."
   },
   "136271": {
     "name": "Timewarped Duke",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_523_G_triple.png"
   },
   "136272": {
-    "img": "3bb3944c19149a8f16664d4e8bb561d0658048d8e003eb41e34bc5e2c60e1baf",
+    "img": "a0c2611538d69dd6a5c27647dbbada4c50681c8d8e40b4c308825e498067ad9e",
     "text": "After you cast a spell on this, get a Growing Ooze. <i>(2 times per turn.)</i>"
   },
   "136273": {
@@ -7249,7 +7269,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_524_G_triple.png"
   },
   "136274": {
-    "img": "39f4d27992565ffe1e0ec00b816777e6b22d70196ea74786138a89e01f20202a",
+    "img": "c68295ca68e14cf3d2b77936b880a6127ec4e688cd4d06744e1f8e61eead0a29",
     "text": "Whenever you discard a minion, gain its <b><b>Bonus Keyword</b>s</b> and stats."
   },
   "136275": {
@@ -7257,8 +7277,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_525_G_triple.png"
   },
   "136276": {
-    "img": "424f4a6780e27fff83ffa691514855f2ea629f07b7088c71634f186e27fa25bb",
-    "text": "When you sell this, get a <b>Magnetic</b> Satellite with this minion's <b><b>Bonus Keyword</b>s</b> and stats."
+    "img": "2e0bbc91093279e437d9e4c658da37e9df6f7ff6362fea002254e20a281818bf",
+    "text": "When you sell this, get 2 <b>Magnetic</b> Satellites with this minion's <b>Bonus Keywords</b> and stats."
   },
   "136277": {
     "name": "Timewarped Recyclebot",
@@ -7273,16 +7293,16 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_230_G_triple.png"
   },
   "136280": {
-    "img": "6996e9d6bf48185659e4ff4fad4218dd67fe4921739adfe2e5d3049c9c13a22a",
-    "text": "<b>Activate (0):</b> Discard all cards in your hand. Give your minions +5/+5 for each discarded."
+    "img": "98dc1f09a5bdc51d2354192a41cfa0e99f9ae6321e86d6a56840a8e9ffd8eab4",
+    "text": "<b>Activate (0):</b> Discard all cards in your hand. Give your minions +3/+3 for each discarded."
   },
   "136281": {
     "name": "Timewarped K'Thir",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_526_G_triple.png"
   },
   "136284": {
-    "img": "09edd6d98aca3a3b84d425b2554e65597cb86742c1b3c1c7b924497455f315c2",
-    "text": "<b>Deathrattle:</b> Give your <b>Deity</b> +4/+4. <i>(Improved by each card you've discarded this game!)</i>"
+    "img": "f29f0f9dc206c73e9c7bef8ff4e961a4f0c8c3441d9af19c613b5292c8cf6fb2",
+    "text": "<b>Deathrattle:</b> Give your <b>Deity</b> +3/+3. <i>(Improved by each card you've discarded this game!)</i>"
   },
   "136285": {
     "name": "Timewarped Converter",
@@ -7297,8 +7317,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_529_G_triple.png"
   },
   "136290": {
-    "img": "f0743e55ca9c87f0e12791814b00042302a7c5c2ce6dde47ce07777e170e9cfe",
-    "text": "<b>Deathrattle:</b> Give this minion's maximum stats to your <b>Deity</b>."
+    "img": "36fed00bd21cf2824b5f5d7605062b5590ca4f771aa34d0375c2aa9e377a71f5",
+    "text": "<b>Deathrattle:</b> Give this minion's maximum Attack to your <b>Deity</b>."
   },
   "136291": {
     "name": "Timewarped Spawn of N'Zoth",
@@ -7353,7 +7373,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_232_G_triple.png"
   },
   "136304": {
-    "img": "bd4fe6098093ba22735add0eecfd3caed8d46c7132da2679dcd764ac0f8deff6",
+    "img": "858f1b041a8ca6f7d458871084a5b5f4fa7b69d8b377b8bbaa51805d501d44af",
     "text": "Whenever the Tavern would offer a minion from Tier 2 or below, it offers a <b>Bounty</b> instead."
   },
   "136305": {
@@ -7381,15 +7401,15 @@
     "text": "Your <b>Refreshes</b> this turn will occasionally be helpful."
   },
   "136342": {
-    "img": "56309bb49d02fd6508a70bc85fd99c1bb0d73523477214a72edbb1702aad06b0",
-    "text": "<b>Activate (1):</b> <b>Discover</b> a Tavern spell and get a 1/1 Murloc to teach that spell."
+    "img": "b8203bbb7dbf71684eae2fad0be94e5da0baf2b901f0b438083c56273f3af4ca",
+    "text": "<b>Activate (2):</b> <b>Discover</b> a Tavern spell and get a 1/1 Murloc to teach that spell."
   },
   "136343": {
     "name": "Timewarped Mycologist",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_805_G_triple.png"
   },
   "136344": {
-    "img": "77c22a84e9bcff68800f9ae4b8b5ef4c55f5245aee0b725934f45c63f9787872",
+    "img": "de4f8e56d7003dcd565659c48b6dbbd5bcb06ac2a794be35886d6e1f8c3c1753",
     "text": "<b>Rally:</b> Get a Growing Ooze."
   },
   "136345": {
@@ -7397,8 +7417,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_521_G_triple.png"
   },
   "136346": {
-    "img": "cef7b24d959117d4418ec2910faef30996a901dba4a2c97e2b71c3671fc33e65",
-    "text": "At the end of your turn, give a friendly minion of each type +3/+3 and improve this."
+    "img": "328fc3bc29790ff3458139b2b464a4f61aea714673fe33d14ac152f417031091",
+    "text": "At the end of your turn, give a friendly minion of each type +4/+3 and improve this."
   },
   "136347": {
     "name": "Eclectic Musician",
@@ -7421,15 +7441,15 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_400_G_triple.png"
   },
   "136407": {
-    "img": "e331344aa65b22fd6aaf0e70f143df10b78744e56a6655a53a60b4132a6eafd7",
-    "text": "<b>Activate (0):</b> Trigger all friendly end of turn effects."
+    "img": "011c64c4ac5668a421630fb142a3fd79a20564ffebc3423fc6887037263a46cc",
+    "text": "<b>Activate (0):</b> Trigger all your minions' end of turn effects."
   },
   "136408": {
     "name": "Timewarped Engineer",
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_401_G_triple.png"
   },
   "136409": {
-    "img": "460474fd191c30b6be3788ca6cd791af195ba276182aa611a3aa184b2afda8ba",
+    "img": "b6e150c6a9d8b85bfeaaf51e3e19fb31023a7a30607b4a257ab686b1a4c4f62a",
     "text": "<b>Battlecry</b> minions in the Tavern cost (1) less."
   },
   "136410": {
@@ -7445,8 +7465,8 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_500_G_triple.png"
   },
   "136433": {
-    "img": "82c563a53c76b3d39d64ab7483bfec73f1b3d58cc769f99920bc2c59ef2e4894",
-    "text": "<b>Resilient</b> <b>Activate (1):</b> Give another Demon +15 Health and <b>Resilient</b>."
+    "img": "227e3842666b91fde27a5f84ec8f8f621df58424f98b8e51f006c7e7b87c85fe",
+    "text": "<b>Resilient</b> <b>Activate (1):</b> Give another Demon +30 Health and <b>Resilient</b>."
   },
   "136434": {
     "name": "Timewarped Mosher",
@@ -7461,7 +7481,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_503_G_triple.png"
   },
   "136443": {
-    "img": "9e18b5a1f3b9ad7c8d43b0ad545c77308b53ae94813c4cf417c0d3495605951a",
+    "img": "1adee243461f558cba2a46d26efadf9d6d129b33a2df98899e4ba07859d60dea",
     "text": "<b>Activate (0):</b> Choose a minion in the Tavern. Consume it to gain its <b><b>Bonus Keyword</b>s</b> and stats."
   },
   "136444": {
@@ -7469,7 +7489,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_305_G_triple.png"
   },
   "136445": {
-    "img": "210ba14d1434a886d2e347fc04b88398d48128e44d9103fce7a713e1012deb37",
+    "img": "817f413bca97ad8ba017d11c5df72c2fea3ef7a745b2ad09ca71d26d784f281c",
     "text": "<b>Activate (0):</b> Cast Echoing Roar on this and another friendly minion."
   },
   "136446": {
@@ -7477,7 +7497,7 @@
     "img": "https://art.hearthstonejson.com/v1/bgs/latest/enUS/512x/BG37_Giant_306_G_triple.png"
   },
   "136447": {
-    "img": "88cffe545cb3ca348cb8b40fa20a16a24f322e3003613156d3b671fb1da7b702",
+    "img": "1f500f15508f67c707fe8a3ad73f3d59b429096799175abf10f010cf52d7679e",
     "text": "At the end of your turn, get a random <b>Chromadrake</b> and trigger its <b>Battlecry</b>."
   },
   "136448": {

@@ -21416,7 +21416,7 @@
     "attack": 2,
     "health": 2,
     "text": "<b>전투의 함성:</b> <b>위즈뱅의 장난감 공방</b> 카드를 <b>발견</b>합니다.",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/0f6bdc7de3157ebd242a0326be912d1901bdd0fdbb029321ac1db01b3ae32f46.png",
+    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/af69759e4f0ff5b53fba4a599b989809b2c99c132bdc627ac2515067c3d54f13.png",
     "cropImage": "https://art.hearthstonejson.com/v1/tiles/SCH_199t36.jpg"
   },
   "113237": {
@@ -27354,9 +27354,9 @@
     "cardType": "하수인",
     "minionType": "정령",
     "attack": 2,
-    "health": 2,
+    "health": 1,
     "text": "<b>속공</b>",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/094e365616e94530895cecea947d8bda2521064dbbbd4f68c863a849aaf5c962.png",
+    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/bbd93ff0ae573ec23e67ee1b241b2388294fd5bafa2ad2f0e5bba3c30fe175d4.png",
     "cropImage": "https://art.hearthstonejson.com/v1/tiles/BE_349t.jpg"
   },
   "131327": {

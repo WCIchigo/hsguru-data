@@ -65505,7 +65505,7 @@
     "minionType2": null,
     "spellSchool": null,
     "keywords": "도발 전투의 함성 발견",
-    "text": "<b>전투의 함성:</b> 내 덱에서 카드를 <b>발견</b>합니다. 내 덱에 카드가 없으면 대신 +4/+4를 얻습니다.",
+    "text": "<b>도발</b>, <b>전투의 함성</b>: 내 덱에서 카드를 <b>발견</b>합니다. 내 덱에 카드가 없으면 대신 +4/+4를 얻습니다.",
     "flavorText": "너 박살낸다!",
     "attack": 2,
     "health": 2,
@@ -65513,7 +65513,7 @@
     "collectible": true,
     "childIds": null,
     "cardId": "JAIL_734",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/9d7dcc367749586fe496396467f7f990ab0c3f7cebf439ddae2a09d02f430e91.png",
+    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/b202a0ef2146da87a4831e093773fa4fa848297cbf38b823d30a2daa6e9a3206.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/49728f54c4229bcd36ef8e286f7460ce148c32eb34873b46da66c4dabe45c9c7.png",
     "isStandard": true
   },
@@ -120476,7 +120476,7 @@
       125416
     ],
     "cardId": "CATA_780",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/c4ac158aaf42f55ba55b2ac31411cf0291e9d012890769ee2e9f842edf4771e7.png",
+    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/a4b0ca2222fcabbe8650e0258dea29e2d26672eac6bccfc984516b538b2d5916.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/00bd7267565044ba7bdf17a3b4b604879028aa1cd5f4a8c8c02f09c96be4a05c.png",
     "isStandard": true
   },
@@ -153128,7 +153128,7 @@
     ],
     "cardId": "TIME_713",
     "img": "https://raw.githubusercontent.com/WCIchigo/hsguru-data/main/override_img/ko/120805.png",
-    "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/9d8aade331febec772d86bc7d8cd48b3220b52eacc169d99fdf9db64d45539bf.png",
+    "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/69b24165ec9d7ad28e9f0c95508b4f09eaa76c947ea69e1a21de63237f3c66eb.png",
     "isStandard": true
   },
   {
@@ -159967,7 +159967,7 @@
     "minionType2": null,
     "spellSchool": null,
     "keywords": "거수 +X",
-    "text": "<b>거수 +3. </b> 내가 캐릭터의 생명력을 회복한 후, 무작위 적 하수인을 공격합니다.",
+    "text": "<b>거수 +3. </b>내가 캐릭터의 생명력을 회복한 후, 무작위 적 하수인을 공격합니다.",
     "flavorText": "증오에 찼지만 잔머리도 잘 돌아가는 시네스트라는 대지 깊은 곳에서 검은 피를 소환하여 자신의 세력을 변이시키고 강화했습니다.",
     "attack": 5,
     "health": 9,
@@ -159979,7 +159979,7 @@
       128030
     ],
     "cardId": "CATA_300",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/a669fc33de631b98a8a84bac29dceda1d55ea75278509a134a917e915211affd.png",
+    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/89a018cf565d7f3ddb0cc00322fdcf399adbab9ef6dac2dbfff74d6ea725dabf.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/8a6b99bc0c2a622948e89a2173b91839d06d0a578f42ca83f1d63bdefa82903d.png",
     "isStandard": true
   },
@@ -165014,7 +165014,7 @@
     "collectible": true,
     "childIds": null,
     "cardId": "BE_143",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/b2e73dccc599c1f86cc07c0d248ba3bd73c2585a73aa2a226dd868b53b0ddc7c.png",
+    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/33393bcb98e9fb361653d34abd41563e7d1e97d8dcfb62c7f913dbec39db0d7b.png",
     "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/b622344f4732567d17aef92c5b25f04ae1511fc6c0f522b6a014d444f43bb7aa.png",
     "isStandard": true
   },
@@ -177225,8 +177225,8 @@
     "collectible": true,
     "childIds": null,
     "cardId": "CATA_568",
-    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/09b4d48403ec03224920fbfd777750e2ccb4fef76282fbc842169b1d90b514de.png",
-    "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/a840d71dadb3213586065ba9db758abb5d6626c07adc1197d9ee9a28460ccda3.png",
+    "img": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/619d8dc570d6abc677404da4f4e7507923b01deca707ca6e34219a649076fe1d.png",
+    "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/7612e17dfa3336efa6366741d481ccc25c466d0a16eeb9e795db35a75a88b347.png",
     "isStandard": true
   },
   {
